@@ -70,7 +70,7 @@ In `events.html`, copy one whole `<div class="card event">` block (there's a not
 
 ## Swap in the real logo and photos
 
-- **Logo:** the round badge in the middle of the home page is a stand-in. Upload the real logo to `images` (for example `images/logo.png`). Then in `index.html`, find the note that starts with "LOGO:" and follow it.
+- **Logo:** the logo in the middle of the home page is `images/logo.webp`. To change it, upload the new file to `images` and update the file name in `index.html` (look for the note that starts with "LOGO:").
 - **Home page background:** the illustrated storefronts are `images/downtown.svg`. To use a photo, upload it (for example `images/downtown.jpg`) and change `downtown.svg` to `downtown.jpg` in `style.css` (it appears twice).
 
 ## Add a new Member Spotlight (monthly)
