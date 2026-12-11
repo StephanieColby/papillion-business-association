@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Member Directory | Papillion Downtown Business Association</title>
+  <meta name="description" content="The Papillion Downtown Business Association connects and supports the businesses of downtown Papillion, Nebraska.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER (this block is the same on every page) ===== -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">Papillion <span>Downtown</span> Business Association</a>
+      <nav>
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="directory.html" class="active">Member Directory</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="join.html" class="nav-cta">Join Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-title">
+    <div class="wrap">
+      <h1>Member Directory</h1>
+      <p>Shop, eat, and do business with the members of the Papillion Downtown Business Association.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <input class="search" id="search" type="search" placeholder="Search by name or category..." aria-label="Search the directory">
+
+      <div class="grid" id="directory">
+
+        <!-- =========================================================
+             HOW TO ADD A BUSINESS:
+             Copy everything from <div class="card business"> down to its
+             matching </div>, paste it below the last one, and change the text.
+             Delete any line (phone, website, etc.) that you don't need.
+             ========================================================= -->
+
+        <div class="card business">
+          <span class="tag">Community Organization</span>
+          <h3>American Legion Post 32</h3>
+          <p class="meta"><mark class="todo">Street address</mark></p>
+          <p class="meta"><mark class="todo">Phone</mark></p>
+          <p><a href="#"><mark class="todo">Website</mark></a></p>
+        </div>
+
+        <div class="card business">
+          <span class="tag">Automotive</span>
+          <h3>Don's Auto Repair</h3>
+          <p class="meta"><mark class="todo">Street address</mark></p>
+          <p class="meta"><mark class="todo">Phone</mark></p>
+          <p><a href="#"><mark class="todo">Website</mark></a></p>
+        </div>
+
+        <div class="card business">
+          <span class="tag"><mark class="todo">Category</mark></span>
+          <h3>Monarch Makers</h3>
+          <p class="meta"><mark class="todo">Street address</mark></p>
+          <p class="meta"><mark class="todo">Phone</mark></p>
+          <p><a href="#"><mark class="todo">Website</mark></a></p>
+        </div>
+
+        <div class="card business">
+          <span class="tag">Nonprofit</span>
+          <h3>Moving Veterans Forward</h3>
+          <p class="meta"><mark class="todo">Street address</mark></p>
+          <p class="meta"><mark class="todo">Phone</mark></p>
+          <p><a href="#"><mark class="todo">Website</mark></a></p>
+        </div>
+
+        <div class="card business">
+          <span class="tag">Home Services</span>
+          <h3>Sustainable Heating and Air</h3>
+          <p class="meta"><mark class="todo">Street address</mark></p>
+          <p class="meta"><mark class="todo">Phone</mark></p>
+          <p><a href="#"><mark class="todo">Website</mark></a></p>
+        </div>
+
+      </div>
+
+      <p id="no-results" style="display:none">No businesses match your search.</p>
+
+      <div class="card center" style="margin-top:36px">
+        <h3>Own a downtown business?</h3>
+        <p>Members are listed here for free as part of their membership.</p>
+        <a class="btn dark" href="join.html">Join and get listed</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search box: filters the cards as you type. No need to edit this. -->
+  <script>
+    document.getElementById('search').addEventListener('input', function () {
+      var q = this.value.toLowerCase();
+      var shown = 0;
+      document.querySelectorAll('#directory .business').forEach(function (card) {
+        var match = card.textContent.toLowerCase().indexOf(q) !== -1;
+        card.style.display = match ? '' : 'none';
+        if (match) shown++;
+      });
+      document.getElementById('no-results').style.display = shown ? 'none' : 'block';
+    });
+  </script>
+
+  <!-- ===== FOOTER (this block is the same on every page) ===== -->
+  <footer>
+    <div class="wrap grid">
+      <div>
+        <h3>Papillion Downtown Business Association</h3>
+        <p>Supporting the businesses that make downtown Papillion, Nebraska, a great place to work, shop, and gather.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>Email: <a href="mailto:EMAIL@EXAMPLE.COM"><mark class="todo">EMAIL@EXAMPLE.COM</mark></a><br>
+        Mailing address: <mark class="todo">PO Box / street address</mark></p>
+      </div>
+      <div>
+        <h3>Follow us</h3>
+        <p><a href="#"><mark class="todo">Facebook link</mark></a><br>
+        <a href="#"><mark class="todo">Instagram link</mark></a></p>
+      </div>
+    </div>
+    <div class="wrap"><p>&copy; 2026 Papillion Downtown Business Association</p></div>
+  </footer>
+
+</body>
+</html>

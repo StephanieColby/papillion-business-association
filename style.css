@@ -1,0 +1,125 @@
+/* =========================================================
+   Papillion Downtown Business Association — site styles
+   To change the site colors, edit the values in :root below.
+   ========================================================= */
+
+:root {
+  --navy: #1f3a5f;        /* main brand color (header, headings) */
+  --gold: #d9a441;        /* accent color (buttons, highlights) */
+  --cream: #faf7f0;       /* page background */
+  --ink: #222;            /* body text */
+  --muted: #5c6470;       /* secondary text */
+  --card: #ffffff;        /* card background */
+  --line: #e4ded0;        /* borders */
+  --radius: 10px;
+  --max: 1080px;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.6;
+}
+
+h1, h2, h3, nav, .btn, .tag, footer, .eyebrow {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+h1, h2, h3 { color: var(--navy); line-height: 1.2; }
+
+a { color: var(--navy); }
+
+.wrap { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+
+/* ---------- Header & navigation ---------- */
+.site-header { background: var(--navy); color: #fff; }
+.site-header .wrap {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 12px; padding-top: 14px; padding-bottom: 14px;
+}
+.logo { color: #fff; text-decoration: none; font-family: "Helvetica Neue", Arial, sans-serif; font-weight: 700; font-size: 1.15rem; }
+.logo span { color: var(--gold); }
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+nav a { color: #fff; text-decoration: none; padding: 8px 12px; border-radius: 6px; font-size: 0.95rem; }
+nav a:hover, nav a.active { background: rgba(255,255,255,0.15); }
+nav a.nav-cta { background: var(--gold); color: var(--navy); font-weight: 700; }
+
+/* ---------- Hero ---------- */
+.hero {
+  background: linear-gradient(rgba(31,58,95,0.78), rgba(31,58,95,0.78)), var(--navy);
+  /* To use a photo: put it in the images folder and replace "var(--navy)" above with url("images/your-photo.jpg") center/cover */
+  color: #fff; text-align: center; padding: 80px 0 90px;
+}
+.hero h1 { color: #fff; font-size: clamp(2rem, 5vw, 3.2rem); margin: 0 0 12px; }
+.hero p { font-size: 1.2rem; max-width: 640px; margin: 0 auto 28px; }
+.eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.85rem; color: var(--gold); margin: 0 0 10px; }
+
+.page-title { background: var(--navy); color: #fff; padding: 46px 0; }
+.page-title h1 { color: #fff; margin: 0 0 6px; }
+.page-title p { margin: 0; opacity: 0.9; }
+
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-block; padding: 12px 22px; border-radius: 6px;
+  background: var(--gold); color: var(--navy); font-weight: 700; text-decoration: none;
+  border: 2px solid var(--gold);
+}
+.btn:hover { filter: brightness(1.05); }
+.btn.outline { background: transparent; color: #fff; border-color: #fff; }
+.btn.dark { background: var(--navy); color: #fff; border-color: var(--navy); }
+.btn-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+/* ---------- Sections & cards ---------- */
+section { padding: 56px 0; }
+section.alt { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 22px;
+}
+.card h3 { margin-top: 0; }
+.center { text-align: center; }
+
+/* ---------- Directory ---------- */
+.search {
+  width: 100%; max-width: 420px; padding: 12px 14px; font-size: 1rem;
+  border: 1px solid var(--line); border-radius: 6px; margin-bottom: 24px;
+}
+.tag {
+  display: inline-block; font-size: 0.75rem; padding: 3px 10px; border-radius: 999px;
+  background: #f1e6cc; color: #6b4e12; margin-bottom: 8px;
+}
+.business p { margin: 4px 0; }
+.business .meta { color: var(--muted); font-size: 0.95rem; }
+
+/* ---------- Events ---------- */
+.event { display: flex; gap: 20px; align-items: flex-start; }
+.date-box {
+  flex: 0 0 78px; text-align: center; background: var(--navy); color: #fff;
+  border-radius: var(--radius); padding: 10px 0; font-family: "Helvetica Neue", Arial, sans-serif;
+}
+.date-box .month { display: block; font-size: 0.8rem; text-transform: uppercase; color: var(--gold); letter-spacing: 0.1em; }
+.date-box .day { display: block; font-size: 1.8rem; font-weight: 700; line-height: 1.1; }
+.event h3 { margin: 0 0 4px; }
+.event .meta { color: var(--muted); margin: 0 0 8px; }
+.event-list { display: grid; gap: 18px; }
+
+/* ---------- Placeholder highlight ----------
+   Anything wrapped in <mark class="todo"> is text Stephanie still needs to fill in.
+   Once everything is filled in, these will all be gone. */
+mark.todo { background: #fff3b0; padding: 0 3px; border-radius: 3px; }
+
+/* ---------- Footer ---------- */
+footer { background: #16293f; color: #cfd6df; padding: 36px 0; font-size: 0.95rem; }
+footer a { color: #fff; }
+footer .grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+footer h3 { color: #fff; font-size: 1rem; margin-top: 0; }
+
+@media (max-width: 600px) {
+  .event { flex-direction: column; }
+  section { padding: 40px 0; }
+}
