@@ -85,7 +85,7 @@ That's it. The home page automatically shows the newest spotlight, and every spo
 
 ## Update the Board page
 
-In `board.html`, each person is one `<div class="flip-card">` block. The front has the photo, role, name, and business. The back has the bio and a "Visit" button. Upload each photo to `images`, then change `images/board-placeholder.svg` to that photo's file name, and change the `#` in the Visit button to their website. The president's card is the one marked `president`, which makes it bigger.
+In `board.html`, each person is one `<div class="flip-card">` block. The front has the photo, role, name, and business. The back has the bio and a "Visit" button. Upload each photo to `images`, then change `images/board-placeholder.svg` to that photo's file name, and change the `#` in the Visit button to their website.
 
 ## Change the colors
 

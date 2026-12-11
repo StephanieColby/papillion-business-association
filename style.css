@@ -492,3 +492,6 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .events-panel { border: 3px solid var(--night); box-shadow: 18px 18px 0 var(--monarch), 0 28px 54px rgba(0,0,0,0.28); }
 .spot-feature, .card.center { --pop: var(--sun); }
 @media (prefers-reduced-motion: reduce) { .card, .stat { transition: none; } }
+/* board: all cards the same size, centered rows */
+.board-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 34px 30px; margin-top: 44px; }
+.board-grid .flip-card { width: 280px; }
