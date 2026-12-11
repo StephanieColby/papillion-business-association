@@ -495,3 +495,7 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 /* board: all cards the same size, centered rows */
 .board-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 34px 30px; margin-top: 44px; }
 .board-grid .flip-card { width: 280px; }
+
+/* current DBA logo in header and footer (black text needs a light chip) */
+.logo img, .site-header.bold .logo img { width: auto; height: 68px; transform: none; background: #fff; padding: 6px 12px; border-radius: 12px; box-shadow: 4px 4px 0 var(--sun); }
+.footer-logo { display: block; height: 70px; width: auto; background: #fff; padding: 8px 14px; border-radius: 12px; margin-bottom: 12px; }
