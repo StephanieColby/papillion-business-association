@@ -11,7 +11,7 @@
 <body>
 
   <!-- ===== HEADER (this block is the same on every page) ===== -->
-  <header class="site-header">
+  <header class="site-header bold">
     <div class="wrap">
       <a class="logo" href="index.html">
         <img src="images/butterfly.svg" alt="">
@@ -29,7 +29,7 @@
     </div>
   </header>
 
-  <div class="page-title">
+  <div class="page-title bold">
     <img class="flutter" src="images/butterfly.svg" alt="">
     <div class="wrap">
       <h1>Member Directory</h1>
@@ -39,80 +39,123 @@
 
   <section>
     <div class="wrap">
-      <input class="search" id="search" type="search" placeholder="Search by name or category..." aria-label="Search the directory">
+      <div class="center">
+        <p class="lead">Hover over (or tap) a logo to meet the business.</p>
+        <input class="search" id="search" type="search" placeholder="Search by name or category..." aria-label="Search the directory">
+      </div>
 
-      <div class="grid" id="directory">
+      <div class="lineup" id="directory">
 
         <!-- =========================================================
              HOW TO ADD A BUSINESS:
-             Copy everything from <div class="card business"> down to its
+             Copy everything from <div class="biz" tabindex="0"> down to its
              matching </div>, paste it below the last one, and change the text.
-             Delete any line (phone, website, etc.) that you don't need.
+             LOGO: upload the logo to the images folder, then replace
+             <span class="initials">AB</span> with <img src="images/their-logo.png" alt="">
              ========================================================= -->
 
-        <div class="card business">
-          <span class="tag">Community Organization</span>
-          <h3>American Legion Post 32</h3>
-          <p class="meta"><mark class="todo">Street address</mark></p>
-          <p class="meta"><mark class="todo">Phone</mark></p>
-          <p><a href="#"><mark class="todo">Website</mark></a></p>
+        <div class="biz" tabindex="0">
+          <div class="biz-logo"><span class="initials">AL</span></div>
+          <div class="biz-name">American Legion Post 32</div>
+          <div class="biz-pop">
+            <span class="tag">Community Organization</span>
+            <h3>American Legion Post 32</h3>
+            <p><mark class="todo">One or two sentences about the business.</mark></p>
+            <p><mark class="todo">Street address</mark></p>
+            <p><mark class="todo">Phone</mark></p>
+            <p><a href="#"><mark class="todo">Website</mark></a></p>
+          </div>
         </div>
 
-        <div class="card business">
-          <span class="tag">Automotive</span>
-          <h3>Don's Auto Repair</h3>
-          <p class="meta"><mark class="todo">Street address</mark></p>
-          <p class="meta"><mark class="todo">Phone</mark></p>
-          <p><a href="#"><mark class="todo">Website</mark></a></p>
+        <div class="biz" tabindex="0">
+          <div class="biz-logo"><span class="initials">DA</span></div>
+          <div class="biz-name">Don's Auto Repair</div>
+          <div class="biz-pop">
+            <span class="tag">Automotive</span>
+            <h3>Don's Auto Repair</h3>
+            <p><mark class="todo">One or two sentences about the business.</mark></p>
+            <p><mark class="todo">Street address</mark></p>
+            <p><mark class="todo">Phone</mark></p>
+            <p><a href="#"><mark class="todo">Website</mark></a></p>
+          </div>
         </div>
 
-        <div class="card business">
-          <span class="tag"><mark class="todo">Category</mark></span>
-          <h3>Monarch Makers</h3>
-          <p class="meta"><mark class="todo">Street address</mark></p>
-          <p class="meta"><mark class="todo">Phone</mark></p>
-          <p><a href="#"><mark class="todo">Website</mark></a></p>
+        <div class="biz" tabindex="0">
+          <div class="biz-logo"><span class="initials">MM</span></div>
+          <div class="biz-name">Monarch Makers</div>
+          <div class="biz-pop">
+            <span class="tag"><mark class="todo">Category</mark></span>
+            <h3>Monarch Makers</h3>
+            <p><mark class="todo">One or two sentences about the business.</mark></p>
+            <p><mark class="todo">Street address</mark></p>
+            <p><mark class="todo">Phone</mark></p>
+            <p><a href="#"><mark class="todo">Website</mark></a></p>
+          </div>
         </div>
 
-        <div class="card business">
-          <span class="tag">Nonprofit</span>
-          <h3>Moving Veterans Forward</h3>
-          <p class="meta"><mark class="todo">Street address</mark></p>
-          <p class="meta"><mark class="todo">Phone</mark></p>
-          <p><a href="#"><mark class="todo">Website</mark></a></p>
+        <div class="biz" tabindex="0">
+          <div class="biz-logo"><span class="initials">MV</span></div>
+          <div class="biz-name">Moving Veterans Forward</div>
+          <div class="biz-pop">
+            <span class="tag">Nonprofit</span>
+            <h3>Moving Veterans Forward</h3>
+            <p><mark class="todo">One or two sentences about the business.</mark></p>
+            <p><mark class="todo">Street address</mark></p>
+            <p><mark class="todo">Phone</mark></p>
+            <p><a href="#"><mark class="todo">Website</mark></a></p>
+          </div>
         </div>
 
-        <div class="card business">
-          <span class="tag">Home Services</span>
-          <h3>Sustainable Heating and Air</h3>
-          <p class="meta"><mark class="todo">Street address</mark></p>
-          <p class="meta"><mark class="todo">Phone</mark></p>
-          <p><a href="#"><mark class="todo">Website</mark></a></p>
+        <div class="biz" tabindex="0">
+          <div class="biz-logo"><span class="initials">SH</span></div>
+          <div class="biz-name">Sustainable Heating and Air</div>
+          <div class="biz-pop">
+            <span class="tag">Home Services</span>
+            <h3>Sustainable Heating and Air</h3>
+            <p><mark class="todo">One or two sentences about the business.</mark></p>
+            <p><mark class="todo">Street address</mark></p>
+            <p><mark class="todo">Phone</mark></p>
+            <p><a href="#"><mark class="todo">Website</mark></a></p>
+          </div>
         </div>
 
       </div>
 
-      <p id="no-results" style="display:none">No businesses match your search.</p>
+      <p id="no-results" class="center" style="display:none">No businesses match your search.</p>
 
-      <div class="card center" style="margin-top:40px">
+      <div class="card center" style="margin-top:60px">
         <h3>Own a business downtown?</h3>
-        <p>Every member is listed here. Come be part of it.</p>
+        <p>Every member gets a spot in the lineup. Come be part of it.</p>
         <a class="btn" href="join.html">Join and get listed</a>
       </div>
     </div>
   </section>
 
-  <!-- Search box: filters the cards as you type. No need to edit this. -->
+  <!-- Search, and tap-to-open on phones. No need to edit this. -->
   <script>
+    var tiles = document.querySelectorAll('#directory .biz');
     document.getElementById('search').addEventListener('input', function () {
-      var q = this.value.toLowerCase();
-      var shown = 0;
-      document.querySelectorAll('#directory .business').forEach(function (card) {
-        var match = card.textContent.toLowerCase().indexOf(q) !== -1;
-        card.style.display = match ? '' : 'none';
+      var q = this.value.toLowerCase(), shown = 0;
+      tiles.forEach(function (t) {
+        var match = t.textContent.toLowerCase().indexOf(q) !== -1;
+        t.style.display = match ? '' : 'none';
         if (match) shown++;
       });
       document.getElementById('no-results').style.display = shown ? 'none' : 'block';
+    });
+    tiles.forEach(function (t) {
+      t.querySelector('.biz-logo').addEventListener('click', function (e) {
+        e.stopPropagation();
+        var wasOpen = t.classList.contains('open');
+        tiles.forEach(function (x) { x.classList.remove('open'); });
+        if (!wasOpen) t.classList.add('open');
+      });
+    });
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.biz-pop')) tiles.forEach(function (x) { x.classList.remove('open'); });
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { tiles.forEach(function (x) { x.classList.remove('open'); }); document.activeElement.blur(); }
     });
   </script>
 
@@ -126,12 +169,13 @@
         </div>
         <div>
           <h3>Contact</h3>
-          <p>Email: <a href="mailto:EMAIL@EXAMPLE.COM"><mark class="todo">EMAIL@EXAMPLE.COM</mark></a><br>
-          Mailing address: <mark class="todo">PO Box / street address</mark></p>
+          <p>Email: <a href="mailto:info@papilliondba.com">info@papilliondba.com</a><br>
+          109 N. Washington Street, Papillion, NE 68046<br>
+          <a href="tel:+15313295635">(531) 329-5635</a></p>
         </div>
         <div>
           <h3>Follow along</h3>
-          <p><a href="#"><mark class="todo">Facebook link</mark></a><br>
+          <p><a href="https://www.facebook.com/PapillionDowntownBusinessAssociation">Facebook</a><br>
           <a href="#"><mark class="todo">Instagram link</mark></a></p>
         </div>
       </div>

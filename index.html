@@ -11,7 +11,7 @@
 <body>
 
   <!-- ===== HEADER (this block is the same on every page) ===== -->
-  <header class="site-header">
+  <header class="site-header bold">
     <div class="wrap">
       <a class="logo" href="index.html">
         <img src="images/butterfly.svg" alt="">
@@ -29,15 +29,29 @@
     </div>
   </header>
 
-  <!-- ===== BIG WELCOME BANNER ===== -->
-  <div class="hero">
-    <img class="flutter f1" src="images/butterfly.svg" alt="">
-    <img class="flutter f2" src="images/butterfly.svg" alt="">
-    <img class="flutter f3" src="images/butterfly.svg" alt="">
+  <!-- ===== BIG WELCOME BANNER with the logo in the center ===== -->
+  <div class="hero-bold">
+    <div class="hero-art"></div>
     <div class="wrap">
-      <p class="eyebrow">Downtown Papillion, Nebraska</p>
+      <!-- LOGO: this round badge is a stand-in. To use the real logo, upload it to the
+           images folder and replace this whole <svg>...</svg> with:
+           <img class="badge" src="images/logo.png" alt="Papillion Downtown Business Association"> -->
+      <svg class="badge" viewBox="0 0 300 300" role="img" aria-label="Papillion Downtown Business Association">
+        <defs>
+          <path id="arcTop" d="M 45 150 A 105 105 0 0 1 255 150"/>
+          <path id="arcBot" d="M 40 150 A 110 110 0 0 0 260 150"/>
+        </defs>
+        <circle cx="150" cy="150" r="146" fill="#FFF8EE"/>
+        <circle cx="150" cy="150" r="138" fill="none" stroke="#E8731C" stroke-width="6"/>
+        <circle cx="150" cy="150" r="80" fill="#0057A6"/>
+        <circle cx="150" cy="150" r="80" fill="none" stroke="#F4B728" stroke-width="5"/>
+        <text font-family="Fraunces, Georgia, serif" font-weight="800" font-size="23" fill="#0B2E4F" letter-spacing="2"><textPath href="#arcTop" startOffset="50%" text-anchor="middle">PAPILLION DOWNTOWN</textPath></text>
+        <text font-family="Nunito Sans, Arial, sans-serif" font-weight="800" font-size="19" fill="#B8461F" letter-spacing="2"><textPath href="#arcBot" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">BUSINESS ASSOCIATION</textPath></text>
+        <image href="images/butterfly.svg" x="92" y="100" width="116" height="100"/>
+        <circle cx="38" cy="150" r="5" fill="#F4B728"/><circle cx="262" cy="150" r="5" fill="#F4B728"/>
+      </svg>
       <h1>Let's make downtown the place <em>everyone</em> wants to be.</h1>
-      <p>We're the shop owners, makers, restaurants, and neighbors of downtown Papillion, rebuilding our association around one idea: when we work together, more people discover downtown, and every business on the block does better.</p>
+      <p>The shop owners, makers, restaurants, and neighbors of downtown Papillion, working together so more people discover downtown and every business on the block does better.</p>
       <div class="btn-row">
         <a class="btn" href="join.html">Help us build it</a>
         <a class="btn ghost" href="directory.html">Explore downtown</a>
@@ -45,31 +59,40 @@
     </div>
   </div>
 
+  <!-- ===== MEMBER SPOTLIGHT (first thing on the page) =====
+       This fills itself in from spotlights.js (the newest one at the top of that list).
+       To change the spotlight, edit spotlights.js, not this page. -->
+  <section class="block orange angle-up" style="margin-top:-60px;padding-top:150px">
+    <div class="wrap">
+      <div class="spot-row" id="spotlight-feature"></div>
+    </div>
+  </section>
+
   <!-- ===== WHAT WE'RE BUILDING ===== -->
-  <section class="white">
+  <section class="block sky angle-down">
     <div class="wrap">
       <div class="center">
         <p class="eyebrow">Starting fresh in 2027</p>
         <h2>What we're building together</h2>
-        <p class="lead">A new board, updated bylaws, and a clear plan. Here's where we're headed, and we'd love your help getting there.</p>
+        <p class="lead" style="color:var(--night)">A new board, updated bylaws, and a clear plan. Here's where we're headed, and we'd love your help getting there.</p>
       </div>
       <div class="grid">
-        <div class="card feature">
+        <div class="card feature tilt">
           <div class="icon">&#127881;</div>
           <h3>Events with a purpose</h3>
           <p>Fewer, better events, planned well ahead, that bring people downtown and walk them through member doors.</p>
         </div>
-        <div class="card feature">
+        <div class="card feature tilt">
           <div class="icon">&#128227;</div>
           <h3>Marketing downtown together</h3>
           <p>One shared voice for downtown, through our directory, social media, and joint promotion, so no shop has to do it alone.</p>
         </div>
-        <div class="card feature">
+        <div class="card feature tilt">
           <div class="icon">&#129309;</div>
           <h3>A seat at the table</h3>
           <p>Speaking up together on parking, streetscape, signage, and permits, and partnering with the City, the Creative District, and the Community Foundation.</p>
         </div>
-        <div class="card feature">
+        <div class="card feature tilt">
           <div class="icon">&#129419;</div>
           <h3>Neighbors who show up</h3>
           <p>Owners who know each other, send customers each other's way, and show up for each other and for our community.</p>
@@ -78,17 +101,8 @@
     </div>
   </section>
 
-  <!-- ===== MEMBER SPOTLIGHT =====
-       This fills itself in from spotlights.js (the newest one at the top of that list).
-       To change the spotlight, edit spotlights.js, not this page. -->
-  <section class="spotlight-section">
-    <div class="wrap">
-      <div class="spot-feature" id="spotlight-feature"></div>
-    </div>
-  </section>
-
   <!-- ===== TRACK RECORD (numbers come from DBA records; update yearly) ===== -->
-  <section class="dark">
+  <section class="block blue angle-up">
     <div class="wrap">
       <div class="center">
         <p class="eyebrow" style="color:var(--sun)">Already working</p>
@@ -108,36 +122,34 @@
     </div>
   </section>
 
-  <!-- ===== NEXT EVENTS (update these when events change) ===== -->
-  <section>
-    <div class="wrap">
-      <div class="center">
-        <h2>Coming up</h2>
+  <!-- ===== EVENTS (update the list when events change) ===== -->
+  <section class="block cream angle-down">
+    <div class="wrap events-row">
+      <div>
+        <p class="eyebrow">Mark your calendar</p>
+        <h2>Coming up downtown</h2>
+        <p class="lead">Membership meetings, celebrations, and the signature events that fill the sidewalks.</p>
+        <a class="btn" href="events.html">See all events</a>
       </div>
-      <div class="grid">
-        <div class="card feature">
-          <p class="eyebrow">Monday, December 14</p>
-          <h3>Christmas Party &amp; Board Election</h3>
-          <p>Celebrate the season with fellow members and elect the 2027 board.</p>
-        </div>
-        <div class="card feature">
-          <p class="eyebrow">Monday, January 18</p>
-          <h3>Bylaws Vote</h3>
-          <p>Members vote on the proposed 2027 bylaws.</p>
-        </div>
+      <div class="events-panel">
+        <ul>
+          <li><span class="ico">&#127876;</span><div><b>Christmas Party &amp; Board Election</b><span>Monday, December 14</span></div></li>
+          <li><span class="ico">&#128221;</span><div><b>Bylaws Vote</b><span>Monday, January 18</span></div></li>
+          <li><span class="ico">&#9749;</span><div><b>State of the City Breakfast</b><span>March &middot; <mark class="todo">date</mark></span></div></li>
+          <li><span class="ico">&#127808;</span><div><b>St. Pat's Beer Crawl</b><span>March &middot; <mark class="todo">date</mark></span></div></li>
+        </ul>
       </div>
-      <p class="center" style="margin-top:30px"><a class="btn ghost" href="events.html">See all events</a></p>
     </div>
   </section>
 
   <!-- ===== JOIN BAND ===== -->
-  <div class="cta-band">
-    <div class="wrap">
+  <section class="block sun angle-up">
+    <div class="wrap center">
       <h2>Downtown is better when we build it together.</h2>
-      <p>Whether you've been here for decades or just opened your doors, there's a place for you at the table.</p>
-      <a class="btn light" href="join.html">Get involved</a>
+      <p class="lead" style="color:var(--night)">Whether you've been here for decades or just opened your doors, there's a place for you at the table.</p>
+      <a class="btn dark" href="join.html">Get involved</a>
     </div>
-  </div>
+  </section>
 
   <!-- ===== FOOTER (this block is the same on every page) ===== -->
   <footer>
@@ -149,12 +161,13 @@
         </div>
         <div>
           <h3>Contact</h3>
-          <p>Email: <a href="mailto:EMAIL@EXAMPLE.COM"><mark class="todo">EMAIL@EXAMPLE.COM</mark></a><br>
-          Mailing address: <mark class="todo">PO Box / street address</mark></p>
+          <p>Email: <a href="mailto:info@papilliondba.com">info@papilliondba.com</a><br>
+          109 N. Washington Street, Papillion, NE 68046<br>
+          <a href="tel:+15313295635">(531) 329-5635</a></p>
         </div>
         <div>
           <h3>Follow along</h3>
-          <p><a href="#"><mark class="todo">Facebook link</mark></a><br>
+          <p><a href="https://www.facebook.com/PapillionDowntownBusinessAssociation">Facebook</a><br>
           <a href="#"><mark class="todo">Instagram link</mark></a></p>
         </div>
       </div>

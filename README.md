@@ -21,15 +21,15 @@ The website for the Papillion Downtown Business Association: Home (with a monthl
 
 Anything that still needs real info shows up **highlighted in yellow** on the site. In the files it looks like `<mark class="todo">...</mark>`. Replace the whole thing, tags included, with your text.
 
-- [ ] Association email address (footer on every page, plus the "Email us" buttons on Events and Join). Search each file for `EMAIL@EXAMPLE.COM`.
-- [ ] Mailing address (footer on every page)
-- [ ] Facebook and Instagram links (footer on every page)
+- [ ] Confirm the contact info in the footer (email, address, phone, Facebook). It was copied from papilliondba.com.
+- [ ] Instagram link, or delete it (footer on every page)
 - [ ] Time and location for the Dec 14 Christmas party and Jan 18 bylaws vote (Events page)
+- [ ] March dates for the Breakfast and Beer Crawl (home page events panel)
 - [ ] Regular meeting schedule, or delete that event card (Events page)
 - [ ] Time and location for the Nov 16 meeting, or just delete that line (Events page)
 - [ ] Annual dues, membership year, who can join, and how to pay (Join page)
 - [ ] Membership form link, such as a Google Form (Join page)
-- [ ] Address, phone, website, and category for each business (Directory page). Confirm each member is OK being listed, and that the categories are right.
+- [ ] Logo, description, address, phone, website, and category for each business (Directory page). Confirm each member is OK being listed, and that the categories are right.
 - [ ] Board photos and bios, the Secretary's name, and each person's business link (Board page)
 - [ ] January Member Spotlight: photos, story, and details (`spotlight-2027-01.html` and the top entry in `spotlights.js`)
 - [ ] Delete the two "Example" entries in `spotlights.js` once you have real past spotlights
@@ -45,23 +45,33 @@ Tip: the footer and the menu are copied on every page, so a change there has to 
 
 ## Add a business to the directory
 
-In `directory.html`, copy one whole block like this, paste it below the last one, and change the text:
+The directory is a lineup of logo tiles. Hovering (or tapping on a phone) pops out the business details. In `directory.html`, copy one whole block like this, paste it below the last one, and change the text:
 
 ```html
-<div class="card business">
-  <span class="tag">Restaurant</span>
-  <h3>Business Name</h3>
-  <p class="meta">123 N Washington St, Papillion, NE</p>
-  <p class="meta">(402) 555-0100</p>
-  <p><a href="https://example.com">example.com</a></p>
+<div class="biz" tabindex="0">
+  <div class="biz-logo"><img src="images/business-logo.png" alt=""></div>
+  <div class="biz-name">Business Name</div>
+  <div class="biz-pop">
+    <span class="tag">Restaurant</span>
+    <h3>Business Name</h3>
+    <p>One or two sentences about the business.</p>
+    <p>123 N Washington St, Papillion, NE</p>
+    <p>(402) 555-0100</p>
+    <p><a href="https://example.com">example.com</a></p>
+  </div>
 </div>
 ```
 
-Delete any line you don't need.
+Upload the logo to the `images` folder first. If there's no logo yet, use `<span class="initials">AB</span>` in place of the `<img>` and it shows the initials. Delete any line you don't need.
 
 ## Add an event
 
 In `events.html`, copy one whole `<div class="card event">` block (there's a note in the file showing where it starts and ends), paste it in date order, and change the month, day, title, time, place, and description. Also update the two "Coming up" cards on the home page (`index.html`).
+
+## Swap in the real logo and photos
+
+- **Logo:** the round badge in the middle of the home page is a stand-in. Upload the real logo to `images` (for example `images/logo.png`). Then in `index.html`, find the note that starts with "LOGO:" and follow it.
+- **Home page background:** the illustrated storefronts are `images/downtown.svg`. To use a photo, upload it (for example `images/downtown.jpg`) and change `downtown.svg` to `downtown.jpg` in `style.css` (it appears twice).
 
 ## Add a new Member Spotlight (monthly)
 

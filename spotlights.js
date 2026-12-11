@@ -46,12 +46,12 @@ var SPOTLIGHTS = [
   if (feature && SPOTLIGHTS.length) {
     var s = SPOTLIGHTS[0];
     feature.innerHTML =
-      '<div class="spot-photo"><img src="' + s.photo + '" alt="' + esc(s.name) + '"></div>' +
-      '<div class="spot-text">' +
-        '<p class="eyebrow">Member Spotlight &middot; ' + esc(s.month) + '</p>' +
+      '<div class="popout"><img src="' + s.photo + '" alt="' + esc(s.name) + '"></div>' +
+      '<div>' +
+        '<span class="spot-label">Member Spotlight &middot; ' + esc(s.month) + '</span>' +
         '<h2>' + esc(s.name) + '</h2>' +
         '<p>' + esc(s.summary) + '</p>' +
-        '<a class="btn" href="' + s.page + '">Read more</a>' +
+        '<a class="btn dark" href="' + s.page + '">Read more</a>' +
       '</div>';
   }
 
