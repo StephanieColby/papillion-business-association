@@ -24,7 +24,7 @@ Anything that still needs real info shows up **highlighted in yellow** on the si
 - [ ] Confirm the contact info in the footer (email, address, phone, Facebook). It was copied from papilliondba.com.
 - [ ] Instagram link, or delete it (footer on every page)
 - [ ] Time and location for the Dec 14 Christmas party and Jan 18 bylaws vote (Events page)
-- [ ] March dates for the Breakfast and Beer Crawl (home page events panel)
+- [ ] March date for the State of the City Breakfast (home page events panel)
 - [ ] Regular meeting schedule, or delete that event card (Events page)
 - [ ] Time and location for the Nov 16 meeting, or just delete that line (Events page)
 - [ ] Annual dues, membership year, who can join, and how to pay (Join page)

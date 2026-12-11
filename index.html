@@ -95,13 +95,13 @@
         <h2>When downtown works together, it shows.</h2>
       </div>
       <div class="stats">
-        <div class="stat"><span class="num">35</span><span class="label">member businesses in 2026</span></div>
-        <div class="stat"><span class="num">205</span><span class="label">St. Pat's Beer Crawl tickets across 2025 and 2026</span></div>
-        <div class="stat"><span class="num">16</span><span class="label">member stops on a single crawl night in 2026</span></div>
-        <div class="stat"><span class="num">61</span><span class="label">community and business leaders at the 2026 State of the City Breakfast</span></div>
+        <div class="stat"><span class="num" data-count="35">35</span><span class="label">member businesses in 2026</span></div>
+        <div class="stat"><span class="num" data-count="6">6</span><span class="label">community partners working alongside us</span></div>
+        <div class="stat"><span class="num" data-count="73">73</span><span class="label">tickets sold for the 2025 State of the City Breakfast</span></div>
+        <div class="stat"><span class="num" data-count="61">61</span><span class="label">community and business leaders at the 2026 State of the City Breakfast</span></div>
       </div>
       <ul class="proof">
-        <li>Our <strong>St. Pat's Beer Crawl</strong> and <strong>State of the City Breakfast</strong> have each paid for themselves, with money left over, two years running.</li>
+        <li>Our <strong>State of the City Breakfast</strong> has paid for itself, with money left over, two years running.</li>
         <li>The 2026 <strong>Painting Palooza</strong> was fully sponsored by Citizens State Bank, and the artwork hung in downtown businesses.</li>
       </ul>
       <p class="quote">We keep the events that work, fix the ones that don't, and stop the ones members don't want.</p>
@@ -122,7 +122,6 @@
           <li><span class="ico">&#127876;</span><div><b>Christmas Party &amp; Board Election</b><span>Monday, December 14</span></div></li>
           <li><span class="ico">&#128221;</span><div><b>Bylaws Vote</b><span>Monday, January 18</span></div></li>
           <li><span class="ico">&#9749;</span><div><b>State of the City Breakfast</b><span>March &middot; <mark class="todo">date</mark></span></div></li>
-          <li><span class="ico">&#127808;</span><div><b>St. Pat's Beer Crawl</b><span>March &middot; <mark class="todo">date</mark></span></div></li>
         </ul>
       </div>
     </div>
@@ -162,5 +161,29 @@
   </footer>
 
   <script src="spotlights.js"></script>
+  <!-- Makes the numbers count up when they scroll into view. To change a number,
+       edit both the data-count value and the number itself. -->
+  <script>
+    (function () {
+      var nums = document.querySelectorAll('.num[data-count]');
+      if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      nums.forEach(function (n) { n.textContent = '0'; });
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          io.unobserve(e.target);
+          var el = e.target, end = +el.dataset.count, start = null, dur = 1600;
+          function step(t) {
+            if (!start) start = t;
+            var p = Math.min((t - start) / dur, 1);
+            el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+            if (p < 1) requestAnimationFrame(step);
+          }
+          requestAnimationFrame(step);
+        });
+      }, { threshold: 0.5 });
+      nums.forEach(function (n) { io.observe(n); });
+    })();
+  </script>
 </body>
 </html>

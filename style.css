@@ -462,3 +462,33 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
   box-shadow: 14px 14px 0 var(--monarch), 0 24px 50px rgba(0,0,0,0.35); transform: rotate(-2deg);
 }
 .logo-card img { display: block; width: min(420px, 70vw); height: auto; }
+
+/* ---------- Extra pop-out on every tile ---------- */
+.card, .stat {
+  border: 3px solid var(--night);
+  box-shadow: 10px 10px 0 var(--pop, var(--monarch)), 0 18px 34px rgba(11,46,79,0.18);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card:hover, .stat:hover {
+  transform: translate(-4px, -6px) rotate(0);
+  box-shadow: 16px 18px 0 var(--pop, var(--monarch)), 0 26px 44px rgba(11,46,79,0.22);
+}
+.grid > .card:nth-child(4n+2), .stats > .stat:nth-child(4n+2) { --pop: var(--blue); }
+.grid > .card:nth-child(4n+3), .stats > .stat:nth-child(4n+3) { --pop: var(--sun); }
+.grid > .card:nth-child(4n+4), .stats > .stat:nth-child(4n+4) { --pop: var(--sky); }
+.block.blue .stat { background: rgba(255,255,255,0.08); border-color: rgba(255,255,255,0.85); }
+.block.sky .grid > .card:nth-child(4n+4) { --pop: var(--night); }
+.block.orange .card { --pop: var(--sun); }
+.tilt:hover { transform: translate(-4px, -6px) rotate(0); }
+.feature { border-top-width: 8px; }
+.flip-front { border: 3px solid var(--night); box-shadow: 10px 10px 0 var(--pop, var(--sky)), 0 18px 34px rgba(11,46,79,0.18); }
+.board-grid .flip-card:nth-child(4n+2) .flip-front { --pop: var(--sun); }
+.board-grid .flip-card:nth-child(4n+3) .flip-front { --pop: var(--monarch); }
+.board-grid .flip-card:nth-child(4n+4) .flip-front { --pop: var(--blue); }
+.president .flip-front { --pop: var(--monarch); box-shadow: 14px 14px 0 var(--monarch), 0 24px 44px rgba(232,115,28,0.3); }
+.flip-back { border: 3px solid var(--night); }
+.biz-logo { box-shadow: 12px 12px 0 var(--c, var(--monarch)), 0 18px 30px rgba(11,46,79,0.2); }
+.biz:hover .biz-logo, .biz:focus-within .biz-logo, .biz.open .biz-logo { box-shadow: 18px 20px 0 var(--c, var(--monarch)), 0 28px 40px rgba(11,46,79,0.25); }
+.events-panel { border: 3px solid var(--night); box-shadow: 18px 18px 0 var(--monarch), 0 28px 54px rgba(0,0,0,0.28); }
+.spot-feature, .card.center { --pop: var(--sun); }
+@media (prefers-reduced-motion: reduce) { .card, .stat { transition: none; } }
