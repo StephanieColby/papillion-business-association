@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Member Spotlight | Papillion Downtown Business Association</title>
+  <meta name="description" content="Downtown Papillion, Nebraska business owners working together to make downtown the place everyone wants to be.">
+  <link rel="icon" href="images/butterfly.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER (this block is the same on every page) ===== -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html">
+        <img src="images/butterfly.svg" alt="">
+        <span class="logo-text"><small>Papillion</small>Downtown Business Association</span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="directory.html">Member Directory</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="board.html">Our Board</a></li>
+          <li><a href="join.html" class="nav-cta">Join Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       MEMBER SPOTLIGHT PAGE
+       To make a new one: copy spotlight-template.html, rename it
+       (for example spotlight-2027-02.html), fill in the yellow parts,
+       then add it to the top of the list in spotlights.js.
+       ========================================================= -->
+
+  <div class="page-title">
+    <div class="wrap spot-hero">
+      <div class="spot-photo"><img src="images/spotlight-placeholder.svg" alt="Main photo of the business"></div>
+      <div>
+        <p class="eyebrow" style="color:var(--sun)">Member Spotlight &middot; <mark class="todo">Month Year</mark></p>
+        <h1><mark class="todo">Business Name</mark></h1>
+        <p><mark class="todo">A one-line description, for example "Handmade jewelry and gifts on Washington Street since 2015."</mark></p>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="spot-body wrap">
+      <h2><mark class="todo">A headline about their story</mark></h2>
+      <p><mark class="todo">Paragraph 1: who they are and how they got started.</mark></p>
+      <p><mark class="todo">Paragraph 2: what they offer and what makes them different.</mark></p>
+
+      <blockquote><mark class="todo">"A favorite quote from the owner about downtown Papillion."</mark></blockquote>
+
+      <p><mark class="todo">Paragraph 3: what's new or coming up for them, and how they're involved downtown.</mark></p>
+
+      <!-- Extra photos (optional). Delete this block if you don't need it. -->
+      <div class="spot-gallery">
+        <img src="images/spotlight-placeholder.svg" alt="Photo 2">
+        <img src="images/spotlight-placeholder.svg" alt="Photo 3">
+      </div>
+
+      <div class="card spot-visit">
+        <h3>Visit them</h3>
+        <p><mark class="todo">Street address</mark><br>
+        <mark class="todo">Hours</mark><br>
+        <a href="#"><mark class="todo">Website</mark></a> &middot; <a href="#"><mark class="todo">Facebook / Instagram</mark></a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="white">
+    <div class="wrap center">
+      <h2>Past spotlights</h2>
+      <!-- These fill in automatically from spotlights.js -->
+      <div class="bubbles" id="spotlight-past"></div>
+    </div>
+  </section>
+  <!-- ===== FOOTER (this block is the same on every page) ===== -->
+  <footer>
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <h3>Papillion Downtown Business Association</h3>
+          <p>Downtown business owners working together to make downtown Papillion, Nebraska, the place everyone wants to be.</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Email: <a href="mailto:EMAIL@EXAMPLE.COM"><mark class="todo">EMAIL@EXAMPLE.COM</mark></a><br>
+          Mailing address: <mark class="todo">PO Box / street address</mark></p>
+        </div>
+        <div>
+          <h3>Follow along</h3>
+          <p><a href="#"><mark class="todo">Facebook link</mark></a><br>
+          <a href="#"><mark class="todo">Instagram link</mark></a></p>
+        </div>
+      </div>
+      <p class="fine">&copy; 2026 Papillion Downtown Business Association</p>
+    </div>
+  </footer>
+
+  <script src="spotlights.js"></script>
+</body>
+</html>

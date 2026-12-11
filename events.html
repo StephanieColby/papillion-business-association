@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Events | Papillion Downtown Business Association</title>
-  <meta name="description" content="The Papillion Downtown Business Association connects and supports the businesses of downtown Papillion, Nebraska.">
+  <meta name="description" content="Downtown Papillion, Nebraska business owners working together to make downtown the place everyone wants to be.">
+  <link rel="icon" href="images/butterfly.svg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,28 +13,33 @@
   <!-- ===== HEADER (this block is the same on every page) ===== -->
   <header class="site-header">
     <div class="wrap">
-      <a class="logo" href="index.html">Papillion <span>Downtown</span> Business Association</a>
+      <a class="logo" href="index.html">
+        <img src="images/butterfly.svg" alt="">
+        <span class="logo-text"><small>Papillion</small>Downtown Business Association</span>
+      </a>
       <nav>
         <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="directory.html">Member Directory</a></li>
-        <li><a href="events.html" class="active">Events</a></li>
-        <li><a href="join.html" class="nav-cta">Join Us</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="directory.html">Member Directory</a></li>
+          <li><a href="events.html" class="active">Events</a></li>
+          <li><a href="board.html">Our Board</a></li>
+          <li><a href="join.html" class="nav-cta">Join Us</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <div class="page-title">
+    <img class="flutter" src="images/butterfly.svg" alt="">
     <div class="wrap">
       <h1>Events</h1>
-      <p>Membership meetings, networking, and community events in downtown Papillion.</p>
+      <p>Gatherings that bring people downtown and bring business owners together.</p>
     </div>
   </div>
 
   <section>
     <div class="wrap">
-      <h2>Upcoming events</h2>
+      <h2>Upcoming</h2>
 
       <!-- =========================================================
            HOW TO ADD AN EVENT:
@@ -41,7 +47,7 @@
            matching </div> (the one before the next event), paste it
            where you want it, and change the date, title, time, place,
            and description. Keep events in date order.
-           When an event is over, move it to "Past events" or delete it.
+           When an event is over, delete it or move it lower down.
            ========================================================= -->
 
       <div class="event-list">
@@ -51,7 +57,7 @@
           <div>
             <h3>Christmas Party &amp; 2027 Board Election</h3>
             <p class="meta"><mark class="todo">Time</mark> &middot; <mark class="todo">Location</mark></p>
-            <p>Join fellow members to celebrate the season and elect the 2027 executive board. Members in good standing may vote.</p>
+            <p>Celebrate the season with fellow members and elect the 2027 board. Members in good standing vote.</p>
           </div>
         </div>
 
@@ -60,60 +66,76 @@
           <div>
             <h3>Membership Meeting: Bylaws Vote</h3>
             <p class="meta"><mark class="todo">Time</mark> &middot; <mark class="todo">Location</mark></p>
-            <p>Members vote on the proposed 2027 bylaws revision. The proposed bylaws will be sent to members by December 22.</p>
+            <p>Members vote on the proposed 2027 bylaws, which will be sent to members by December 22.</p>
           </div>
         </div>
 
         <div class="card event">
           <div class="date-box"><span class="month"><mark class="todo">Mon</mark></span><span class="day"><mark class="todo">#</mark></span></div>
           <div>
-            <h3>Monthly Membership Meeting</h3>
+            <h3>Membership Meetings</h3>
             <p class="meta"><mark class="todo">Time</mark> &middot; <mark class="todo">Location</mark></p>
-            <p><mark class="todo">Describe the regular meeting schedule, for example "the third Monday of every month".</mark></p>
+            <p>Members meet at least ten times a year to plan events and share news. Guests are always welcome. <mark class="todo">Add the regular day, for example "the third Monday of every month".</mark></p>
           </div>
         </div>
-      </div>
-
-      <h2 style="margin-top:48px">Past events</h2>
-      <div class="event-list">
-
-        <div class="card event">
-          <div class="date-box"><span class="month">Nov</span><span class="day">16</span></div>
-          <div>
-            <h3>Membership Meeting</h3>
-            <p class="meta"><mark class="todo">Time</mark> &middot; <mark class="todo">Location</mark></p>
-            <p>The proposed 2027 board slate was announced and nominations were taken from the floor.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="card center" style="margin-top:40px">
-        <h3>Want to host or sponsor an event?</h3>
-        <p>We are always looking for member businesses to host networking nights and community events.</p>
-        <a class="btn dark" href="mailto:EMAIL@EXAMPLE.COM">Email us</a>
       </div>
     </div>
   </section>
 
+  <section class="white">
+    <div class="wrap">
+      <h2>Our signature events</h2>
+      <p class="lead">The events members tell us are worth doing, and that we plan to keep growing.</p>
+      <div class="grid">
+        <div class="card feature">
+          <p class="eyebrow">Every March</p>
+          <h3>St. Pat's Beer Crawl</h3>
+          <p>One evening, up to 16 downtown stops. 205 guests bought tickets across 2025 and 2026, and members told us it brought in people who had never been through their doors.</p>
+        </div>
+        <div class="card feature">
+          <p class="eyebrow">Every March</p>
+          <h3>State of the City Breakfast</h3>
+          <p>Community and business leaders hear what's next for Papillion. 73 tickets sold in 2025, and 61 leaders attended in 2026.</p>
+        </div>
+        <div class="card feature">
+          <p class="eyebrow">Winter</p>
+          <h3>Painting Palooza</h3>
+          <p>Local artists, with the paintings hung in downtown businesses. The 2026 event was sponsored by Citizens State Bank.</p>
+        </div>
+      </div>
+      <p style="margin-top:30px"><mark class="todo">Optional: add 2027 dates once they're set.</mark></p>
+    </div>
+  </section>
+
+  <div class="cta-band">
+    <div class="wrap">
+      <h2>Have an idea for downtown?</h2>
+      <p>Host a stop, sponsor an event, or join the Events Committee. The best events start with a member who cares.</p>
+      <a class="btn light" href="mailto:EMAIL@EXAMPLE.COM">Email us</a>
+    </div>
+  </div>
+
   <!-- ===== FOOTER (this block is the same on every page) ===== -->
   <footer>
-    <div class="wrap grid">
-      <div>
-        <h3>Papillion Downtown Business Association</h3>
-        <p>Supporting the businesses that make downtown Papillion, Nebraska, a great place to work, shop, and gather.</p>
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <h3>Papillion Downtown Business Association</h3>
+          <p>Downtown business owners working together to make downtown Papillion, Nebraska, the place everyone wants to be.</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Email: <a href="mailto:EMAIL@EXAMPLE.COM"><mark class="todo">EMAIL@EXAMPLE.COM</mark></a><br>
+          Mailing address: <mark class="todo">PO Box / street address</mark></p>
+        </div>
+        <div>
+          <h3>Follow along</h3>
+          <p><a href="#"><mark class="todo">Facebook link</mark></a><br>
+          <a href="#"><mark class="todo">Instagram link</mark></a></p>
+        </div>
       </div>
-      <div>
-        <h3>Contact</h3>
-        <p>Email: <a href="mailto:EMAIL@EXAMPLE.COM"><mark class="todo">EMAIL@EXAMPLE.COM</mark></a><br>
-        Mailing address: <mark class="todo">PO Box / street address</mark></p>
-      </div>
-      <div>
-        <h3>Follow us</h3>
-        <p><a href="#"><mark class="todo">Facebook link</mark></a><br>
-        <a href="#"><mark class="todo">Instagram link</mark></a></p>
-      </div>
+      <p class="fine">&copy; 2026 Papillion Downtown Business Association</p>
     </div>
-    <div class="wrap"><p>&copy; 2026 Papillion Downtown Business Association</p></div>
   </footer>
 
 </body>

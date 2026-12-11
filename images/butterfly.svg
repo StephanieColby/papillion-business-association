@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 100" role="img" aria-label="Monarch butterfly">
+  <g stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round">
+    <!-- upper wings -->
+    <path d="M58 46 C44 14 18 4 8 14 C0 24 8 44 22 52 C34 58 50 54 58 46 Z" fill="#E8731C"/>
+    <path d="M62 46 C76 14 102 4 112 14 C120 24 112 44 98 52 C86 58 70 54 62 46 Z" fill="#E8731C"/>
+    <!-- lower wings -->
+    <path d="M58 52 C46 56 30 62 30 76 C30 88 44 92 52 82 C58 74 60 62 58 52 Z" fill="#F4B728"/>
+    <path d="M62 52 C74 56 90 62 90 76 C90 88 76 92 68 82 C62 74 60 62 62 52 Z" fill="#F4B728"/>
+  </g>
+  <!-- veins -->
+  <g stroke="#1a1a1a" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M56 45 C42 34 28 24 14 18 M56 47 C42 44 28 42 16 40"/>
+    <path d="M64 45 C78 34 92 24 106 18 M64 47 C78 44 92 42 104 40"/>
+    <path d="M57 56 C50 64 42 70 36 78 M63 56 C70 64 78 70 84 78"/>
+  </g>
+  <!-- white wing-edge dots -->
+  <g fill="#fff">
+    <circle cx="14" cy="22" r="2.2"/><circle cx="12" cy="32" r="2.2"/><circle cx="18" cy="44" r="2.2"/>
+    <circle cx="106" cy="22" r="2.2"/><circle cx="108" cy="32" r="2.2"/><circle cx="102" cy="44" r="2.2"/>
+    <circle cx="36" cy="84" r="2"/><circle cx="84" cy="84" r="2"/>
+  </g>
+  <!-- body -->
+  <ellipse cx="60" cy="54" rx="4" ry="20" fill="#1a1a1a"/>
+  <circle cx="60" cy="32" r="5" fill="#1a1a1a"/>
+  <path d="M58 29 C54 20 50 16 46 14 M62 29 C66 20 70 16 74 14" stroke="#1a1a1a" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,17 +1,21 @@
 # Papillion Downtown Business Association website
 
-A simple four-page website: Home, Member Directory, Events, and Join Us. It is plain HTML and CSS, so there is nothing to install and you can edit it right on github.com.
+The website for the Papillion Downtown Business Association: Home (with a monthly Member Spotlight), Member Directory, Events, Our Board, and Join Us. It is plain HTML and CSS, so there is nothing to install and you can edit it right on github.com.
 
 ## What's in here
 
 | File | What it is |
 |---|---|
-| `index.html` | Home page |
+| `index.html` | Home page (includes the Member Spotlight bubble) |
 | `directory.html` | Member business directory (with a search box) |
-| `events.html` | Upcoming and past events |
-| `join.html` | Why join, dues, and how to sign up |
+| `events.html` | Upcoming events and signature events |
+| `board.html` | Board flip cards with photos, bios, and links |
+| `join.html` | Why join, membership details, and how to sign up |
+| `spotlights.js` | The list of Member Spotlights (newest first) |
+| `spotlight-template.html` | Blank page to copy for each new spotlight |
+| `spotlight-2027-01.html` | The first spotlight page (January 2027) |
 | `style.css` | Colors, fonts, and layout for every page |
-| `images/` | Put photos and a logo here |
+| `images/` | Photos, the butterfly, and placeholder images |
 
 ## Fill-in checklist
 
@@ -26,10 +30,12 @@ Anything that still needs real info shows up **highlighted in yellow** on the si
 - [ ] Annual dues, membership year, who can join, and how to pay (Join page)
 - [ ] Membership form link, such as a Google Form (Join page)
 - [ ] Address, phone, website, and category for each business (Directory page). Confirm each member is OK being listed, and that the categories are right.
-- [ ] Optional: a line about the association's history (Home page, About section)
-- [ ] Optional: a downtown photo for the home page banner (see the note in `style.css` under "Hero")
+- [ ] Board photos and bios, the Secretary's name, and each person's business link (Board page)
+- [ ] January Member Spotlight: photos, story, and details (`spotlight-2027-01.html` and the top entry in `spotlights.js`)
+- [ ] Delete the two "Example" entries in `spotlights.js` once you have real past spotlights
+- [ ] Optional: 2027 dates for the signature events (Events page)
 
-Tip: the footer and the menu are copied on every page, so a change there has to be made in all four `.html` files.
+Tip: the footer and the menu are copied on every page, so a change there has to be made in every `.html` file.
 
 ## How to edit on GitHub
 
@@ -57,9 +63,21 @@ Delete any line you don't need.
 
 In `events.html`, copy one whole `<div class="card event">` block (there's a note in the file showing where it starts and ends), paste it in date order, and change the month, day, title, time, place, and description. Also update the two "Coming up" cards on the home page (`index.html`).
 
+## Add a new Member Spotlight (monthly)
+
+1. **Upload the photos.** In the `images` folder, click "Add file > Upload files". Use simple names with no spaces, like `spotlight-2027-02-main.jpg`. Square photos look best in the round bubbles.
+2. **Make the page.** Open `spotlight-template.html`, copy everything, then click "Add file > Create new file", name it `spotlight-2027-02.html` (year and month), and paste. Replace every yellow placeholder with the real story, and change `images/spotlight-placeholder.svg` to your photo names.
+3. **Add it to the list.** Open `spotlights.js` and copy one `{ ... },` block to the very top of the list. Change the month, name, photo, summary (one or two sentences for the home page), and page (the file name from step 2).
+
+That's it. The home page automatically shows the newest spotlight, and every spotlight page automatically shows all the others as "Past spotlights" bubbles at the bottom.
+
+## Update the Board page
+
+In `board.html`, each person is one `<div class="flip-card">` block. The front has the photo, role, name, and business. The back has the bio and a "Visit" button. Upload each photo to `images`, then change `images/board-placeholder.svg` to that photo's file name, and change the `#` in the Visit button to their website. The president's card is the one marked `president`, which makes it bigger.
+
 ## Change the colors
 
-At the top of `style.css`, change `--navy` (main color) and `--gold` (accent color).
+At the top of `style.css` are the colors, taken from the City of Papillion logo and the monarch butterfly: `--monarch` (orange), `--sun` (gold), `--blue`, `--sky`, `--rust`, and `--night` (deep navy). Change a value there and it changes everywhere.
 
 ## Put it online with GitHub Pages (free)
 
