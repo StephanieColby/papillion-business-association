@@ -35,6 +35,8 @@ Anything that still needs real info shows up **highlighted in yellow** on the si
 - [ ] Delete the two "Example" entries in `spotlights.js` once you have real past spotlights
 - [ ] Optional: 2027 dates for the signature events (Events page)
 
+Tip: after you change `style.css` or `spotlights.js`, bump the number in `style.css?v=4` / `spotlights.js?v=4` at the top and bottom of each page (for example to `?v=5`) so visitors' browsers load the new version right away.
+
 Tip: the footer and the menu are copied on every page, so a change there has to be made in every `.html` file.
 
 ## How to edit on GitHub
