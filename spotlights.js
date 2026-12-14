@@ -18,7 +18,7 @@ var SPOTLIGHTS = [
     month: "January 2027",
     name: "Business Name",
     photo: "images/spotlight-placeholder.svg",
-    summary: "One or two sentences that make people want to meet this business. Who they are, what makes them special, and why they love being downtown.",
+    summary: "One or two sentences that make people want to meet this business. Who they are, what makes them special, and why they love being in Papillion.",
     page: "spotlight-2027-01.html"
   },
   {

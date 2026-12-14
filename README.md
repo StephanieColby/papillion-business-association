@@ -1,6 +1,6 @@
-# Papillion Downtown Business Association website
+# Papillion Business Association website
 
-The website for the Papillion Downtown Business Association: Home (with a monthly Member Spotlight), Member Directory, Events, Our Board, and Join Us. It is plain HTML and CSS, so there is nothing to install and you can edit it right on github.com.
+The website for the Papillion Business Association: Home (with a monthly Member Spotlight), Member Directory, Events, Our Board, and Join Us. It is plain HTML and CSS, so there is nothing to install and you can edit it right on github.com.
 
 ## What's in here
 
@@ -73,7 +73,7 @@ In `events.html`, copy one whole `<div class="card event">` block (there's a not
 ## Swap in the real logo and photos
 
 - **Logo:** the logo in the middle of the home page is `images/logo.webp`. To change it, upload the new file to `images` and update the file name in `index.html` (look for the note that starts with "LOGO:").
-- **Home page background:** the illustrated storefronts are `images/downtown.svg`. To use a photo, upload it (for example `images/downtown.jpg`) and change `downtown.svg` to `downtown.jpg` in `style.css` (it appears twice).
+- **Home page background:** the illustrated storefronts are `images/storefronts.svg`. To use a photo, upload it (for example `images/storefronts.jpg`) and change `storefronts.svg` to `storefronts.jpg` in `style.css` (it appears twice).
 
 ## Add a new Member Spotlight (monthly)
 
@@ -97,4 +97,4 @@ At the top of `style.css` are the colors, taken from the City of Papillion logo 
 2. Upload all of these files (drag them onto the repo's "Add file > Upload files" page).
 3. Go to **Settings > Pages**. Under "Build and deployment", set Source to **Deploy from a branch**, branch **main**, folder **/ (root)**, and click Save.
 4. After a minute or two the site is live at `https://YOUR-USERNAME.github.io/pdba-website/`.
-5. Later, you can connect a custom domain (such as `papilliondowntown.org`) in the same Settings > Pages screen.
+5. Later, you can connect a custom domain (such as `papillionbusiness.org`) in the same Settings > Pages screen.
