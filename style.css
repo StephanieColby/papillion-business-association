@@ -1,5 +1,5 @@
 /* =========================================================
-   Papillion Downtown Business Association — site styles
+   Papillion Business Association — site styles
    Colors come from the City of Papillion logo and the monarch butterfly.
    To change a color everywhere, edit its value in :root below.
    ========================================================= */
@@ -334,10 +334,10 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
   padding: 70px 0 230px;
   clip-path: polygon(0 0, 100% 0, 100% 88%, 0 100%);
 }
-/* Background art: swap images/downtown.svg for a real downtown photo (e.g. images/downtown.jpg) */
+/* Background art: swap images/storefronts.svg for a real Papillion photo (e.g. images/storefronts.jpg) */
 .hero-bold .hero-art {
   position: absolute; left: 0; right: 0; bottom: 0; height: 75%;
-  background: url("images/downtown.svg") center bottom / cover no-repeat; opacity: 0.55;
+  background: url("images/storefronts.svg") center bottom / cover no-repeat; opacity: 0.55;
 }
 .hero-bold::after {
   content: ""; position: absolute; inset: 0;
@@ -408,7 +408,7 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 /* ---------- Inner page titles: angled with art ---------- */
 .page-title.bold {
   clip-path: polygon(0 0, 100% 0, 100% 82%, 0 100%); padding: 70px 0 110px;
-  background: linear-gradient(120deg, rgba(0,87,166,0.92), rgba(11,46,79,0.95)), url("images/downtown.svg") center bottom / cover no-repeat;
+  background: linear-gradient(120deg, rgba(0,87,166,0.92), rgba(11,46,79,0.95)), url("images/storefronts.svg") center bottom / cover no-repeat;
 }
 
 /* ---------- Member Directory: 3D logo lineup ---------- */
