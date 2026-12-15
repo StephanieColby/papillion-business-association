@@ -290,6 +290,12 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .org { margin: 2px 0 0; color: var(--muted); font-weight: 600; }
 .since { margin: 10px 0 0; font-size: 0.85rem; line-height: 1.5; color: var(--muted); font-weight: 600; }
 .hint { margin-top: 14px; font-size: 0.8rem; color: var(--blue); font-weight: 700; }
+.past-presidents { margin-top: 56px; text-align: center; }
+.past-presidents h3 { margin: 0 0 16px; font-size: 1.15rem; }
+.past-presidents ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.past-presidents li { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 10px 18px; min-width: 180px; box-shadow: 0 6px 16px rgba(11,46,79,0.08); }
+.past-presidents b { display: block; color: var(--night); }
+.past-presidents span { display: block; font-size: 0.85rem; color: var(--muted); font-weight: 600; }
 .flip-back { transform: rotateY(180deg); background: linear-gradient(160deg, var(--blue), var(--night)); color: #E6EDF5; }
 .president .flip-back { background: linear-gradient(160deg, var(--monarch), var(--rust)); color: #fff; }
 .flip-back h3 { color: #fff; }

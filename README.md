@@ -31,10 +31,11 @@ Anything that still needs real info shows up **highlighted in yellow** on the si
 - [ ] Transparency page: bylaws, financials and Form 990 say "Coming soon", and the footer links are turned off. Turn them back on when there is something to post.
 - [ ] "Member since" year for each business (Directory page) and each board member (Board page)
 - [ ] Board: the date each officer was confirmed, photos (the cards show "Photo coming soon" until then), bios, the business for Paul McNerney (Secretary) and Emily Chilson (Member at Large), and each person's business link (Board page)
+- [ ] Past presidents row under the board: check the names, spellings and businesses, and add anyone missing (Board page)
 - [ ] First Member Spotlight: the home page shows "Coming soon" for now. When it's ready, fill in `spotlight-2027-01.html` and replace the coming-soon entry at the top of `spotlights.js`.
 - [ ] Optional: 2027 dates for the signature events (Events page)
 
-Tip: after you change `style.css` or `spotlights.js`, bump the number in `style.css?v=8` / `spotlights.js?v=5` on each page (for example to `?v=9`) so visitors' browsers load the new version right away.
+Tip: after you change `style.css` or `spotlights.js`, bump the number in `style.css?v=9` / `spotlights.js?v=5` on each page (for example to `?v=10`) so visitors' browsers load the new version right away.
 
 Tip: the footer and the menu are copied on every page, so a change there has to be made in every `.html` file.
 
