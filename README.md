@@ -22,14 +22,13 @@ The website for the Papillion Business Association: Home (with a monthly Member 
 Anything that still needs real info shows up **highlighted in yellow** on the site. In the files it looks like `<mark class="todo">...</mark>`. Replace the whole thing, tags included, with your text.
 
 - [ ] Confirm the contact info in the footer (email, address, phone, Facebook). It was copied from papilliondba.com.
-- [ ] Instagram link, or delete it (footer on every page)
-- [ ] Time and location for the Jan 18 bylaws vote (Events page)
-- [ ] March date for the State of the City Breakfast (home page events panel)
-- [ ] Regular meeting schedule, or delete that event card (Events page)
+- [ ] Date, time and location for the State of the City Breakfast, once set (Events page and the home page events panel)
+- [ ] Location for each month's membership meeting after January (Events page)
 - [ ] 2027 dues amounts (Join page, in the Membership box and on each of the three dues cards)
 - [ ] Stripe Payment Links for the three dues buttons (Join page, see "Connect the dues buttons to Stripe" below)
 - [ ] Membership form link, such as a Google Form (Join page)
-- [ ] Moving Veterans Forward: logo, description, address, phone, and website (Directory page). The other four members are filled in from papilliondba.com. Confirm each member is OK being listed, and that the categories are right.
+- [ ] Directory: all five members have logos and details. Confirm each member is OK being listed, and that the categories and descriptions are right.
+- [ ] Transparency page: bylaws, financials and Form 990 say "Coming soon", and the footer links are turned off. Turn them back on when there is something to post.
 - [ ] Board photos and bios, the Secretary's name, and each person's business link (Board page)
 - [ ] First Member Spotlight: the home page shows "Coming soon" for now. When it's ready, fill in `spotlight-2027-01.html` and replace the coming-soon entry at the top of `spotlights.js`.
 - [ ] Optional: 2027 dates for the signature events (Events page)
