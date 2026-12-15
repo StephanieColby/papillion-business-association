@@ -23,16 +23,15 @@ Anything that still needs real info shows up **highlighted in yellow** on the si
 
 - [ ] Confirm the contact info in the footer (email, address, phone, Facebook). It was copied from papilliondba.com.
 - [ ] Instagram link, or delete it (footer on every page)
-- [ ] Time and location for the Dec 14 Christmas party and Jan 18 bylaws vote (Events page)
+- [ ] Time and location for the Jan 18 bylaws vote (Events page)
 - [ ] March date for the State of the City Breakfast (home page events panel)
 - [ ] Regular meeting schedule, or delete that event card (Events page)
-- [ ] Time and location for the Nov 16 meeting, or just delete that line (Events page)
-- [ ] Annual dues, membership year, who can join, and how to pay (Join page)
+- [ ] 2027 dues amounts (Join page, in the Membership box and on each of the three dues cards)
+- [ ] Stripe Payment Links for the three dues buttons (Join page, see "Connect the dues buttons to Stripe" below)
 - [ ] Membership form link, such as a Google Form (Join page)
-- [ ] Logo, description, address, phone, website, and category for each business (Directory page). Confirm each member is OK being listed, and that the categories are right.
+- [ ] Moving Veterans Forward: logo, description, address, phone, and website (Directory page). The other four members are filled in from papilliondba.com. Confirm each member is OK being listed, and that the categories are right.
 - [ ] Board photos and bios, the Secretary's name, and each person's business link (Board page)
-- [ ] January Member Spotlight: photos, story, and details (`spotlight-2027-01.html` and the top entry in `spotlights.js`)
-- [ ] Delete the two "Example" entries in `spotlights.js` once you have real past spotlights
+- [ ] First Member Spotlight: the home page shows "Coming soon" for now. When it's ready, fill in `spotlight-2027-01.html` and replace the coming-soon entry at the top of `spotlights.js`.
 - [ ] Optional: 2027 dates for the signature events (Events page)
 
 Tip: after you change `style.css` or `spotlights.js`, bump the number in `style.css?v=4` / `spotlights.js?v=4` at the top and bottom of each page (for example to `?v=5`) so visitors' browsers load the new version right away.
@@ -44,6 +43,14 @@ Tip: the footer and the menu are copied on every page, so a change there has to 
 1. Open the file on github.com and click the pencil icon (Edit).
 2. Make your change. Use Ctrl+F (Cmd+F on Mac) to find the text.
 3. Click **Commit changes**. The live site updates in about a minute.
+
+## Connect the dues buttons to Stripe
+
+The Join page has three dues buttons (Historic Downtown, Papillion Business, Nonprofit). Each one points to a placeholder like `#stripe-link-historic-downtown`. For each one:
+
+1. In Stripe, create a Payment Link for that designation and copy it (it starts with `https://buy.stripe.com/`).
+2. In `join.html`, use Ctrl+F (Cmd+F on Mac) to find `#stripe-link-` and replace the placeholder with the link, keeping the quote marks.
+3. On the same card, replace the yellow `$ per year` with the amount, and fill in the yellow 2027 amounts in the Membership box above.
 
 ## Add a business to the directory
 

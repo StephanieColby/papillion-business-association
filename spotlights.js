@@ -11,30 +11,32 @@
      photo   - the photo file in the images folder
      summary - one or two sentences for the home page bubble
      page    - the spotlight page you made from spotlight-template.html
+     button  - optional: the button text (leave it out for "Read more")
    ========================================================= */
 
 var SPOTLIGHTS = [
+  /* COMING SOON: while this entry is first, the home page shows a
+     "coming soon" bubble instead of a spotlight. When the first real
+     spotlight is ready, delete this whole block, from the { to the }. */
+  {
+    month: "Starting January 2027",
+    name: "Coming soon",
+    photo: "images/spotlight-coming-soon.svg",
+    summary: "Each month we'll feature one member business right here: their story, their people, and what makes them part of Papillion. Members, yours could be next.",
+    page: "join.html",
+    button: "Become a member",
+    comingSoon: true
+  }
+  /* Example of a real entry. Copy it to the top of the list, fill it in,
+     and put a comma after its closing } if another entry follows it.
   {
     month: "January 2027",
     name: "Business Name",
-    photo: "images/spotlight-placeholder.svg",
-    summary: "One or two sentences that make people want to meet this business. Who they are, what makes them special, and why they love being in Papillion.",
-    page: "spotlight-2027-01.html"
-  },
-  {
-    month: "Example: December 2026",
-    name: "Past Spotlight",
-    photo: "images/spotlight-placeholder.svg",
-    summary: "Example entry so you can see how past spotlights look. Delete it once you have real ones.",
-    page: "spotlight-2027-01.html"
-  },
-  {
-    month: "Example: November 2026",
-    name: "Past Spotlight",
-    photo: "images/spotlight-placeholder.svg",
-    summary: "Example entry. Delete it once you have real ones.",
+    photo: "images/spotlight-2027-01-main.jpg",
+    summary: "One or two sentences that make people want to meet this business.",
     page: "spotlight-2027-01.html"
   }
+  */
 ];
 
 /* ---------- You don't need to edit below this line ---------- */
@@ -51,7 +53,7 @@ var SPOTLIGHTS = [
         '<span class="spot-label">Member Spotlight &middot; ' + esc(s.month) + '</span>' +
         '<h2>' + esc(s.name) + '</h2>' +
         '<p>' + esc(s.summary) + '</p>' +
-        '<a class="btn dark" href="' + s.page + '">Read more</a>' +
+        '<a class="btn dark" href="' + s.page + '">' + esc(s.button || 'Read more') + '</a>' +
       '</div>';
   }
 
@@ -61,6 +63,7 @@ var SPOTLIGHTS = [
     var here = location.pathname.split('/').pop();
     var html = '';
     SPOTLIGHTS.forEach(function (s) {
+      if (s.comingSoon) return;
       if (s.page === here && s === SPOTLIGHTS.filter(function (x) { return x.page === here; })[0]) return;
       html += '<a class="bubble" href="' + s.page + '">' +
                 '<img src="' + s.photo + '" alt="">' +

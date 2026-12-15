@@ -139,11 +139,51 @@
       <div class="card">
         <p><strong>Members</strong> are businesses and nonprofits across Papillion. Every member votes on association business and can serve on the board.</p>
         <p><strong>Designations:</strong> each member is listed as Historic Downtown, Papillion Business, or Nonprofit. Designations are used for the directory, dues, and event perks, never for voting.</p>
-        <p><strong>Annual dues:</strong> <mark class="todo">$ amount per year (by designation, if the board sets different amounts)</mark></p>
+        <p><strong>Annual dues:</strong> set each year by the board, by designation. <mark class="todo">2027 amounts, once the board sets them</mark></p>
         <p><strong>Membership year:</strong> January 1 through December 31. Renewals are due January 1.</p>
         <p><strong>Your Delegate:</strong> each member business names one person as its main contact, who also votes on its behalf.</p>
-        <p><strong>How to pay:</strong> <mark class="todo">for example, check payable to the association, or an online payment link</mark></p>
+        <p><strong>How to pay:</strong> online by card, with the buttons below.</p>
       </div>
+    </div>
+  </section>
+
+  <!-- ===== PAY YOUR DUES (Stripe) =====
+       Each button below goes to a Stripe Payment Link. To connect one:
+       1. In Stripe, create a Payment Link for that designation.
+       2. Copy the link (it starts with https://buy.stripe.com/).
+       3. Replace the matching #stripe-link-... below with it, keeping the quote marks.
+       4. Replace the yellow dues line on that card with the amount, for example "$100 per year".
+       Don't put a price here until it matches the price in Stripe. -->
+  <section id="dues">
+    <div class="wrap">
+      <div class="center">
+        <h2>Pay your dues online</h2>
+        <p class="lead">Pick your designation and pay securely by card. Once you've paid, a board member will reach out to welcome you and set up your directory listing.</p>
+      </div>
+      <div class="grid">
+        <div class="card feature">
+          <div class="icon">&#127963;&#65039;</div>
+          <h3>Historic Downtown</h3>
+          <p>Businesses in Papillion's historic downtown.</p>
+          <p><strong>Dues:</strong> <mark class="todo">$ per year</mark></p>
+          <a class="btn" href="#stripe-link-historic-downtown">Pay Historic Downtown dues</a>
+        </div>
+        <div class="card feature">
+          <div class="icon">&#127978;</div>
+          <h3>Papillion Business</h3>
+          <p>Businesses anywhere else in Papillion.</p>
+          <p><strong>Dues:</strong> <mark class="todo">$ per year</mark></p>
+          <a class="btn" href="#stripe-link-papillion-business">Pay Papillion Business dues</a>
+        </div>
+        <div class="card feature">
+          <div class="icon">&#128153;</div>
+          <h3>Nonprofit</h3>
+          <p>Nonprofit organizations serving Papillion.</p>
+          <p><strong>Dues:</strong> <mark class="todo">$ per year</mark></p>
+          <a class="btn" href="#stripe-link-nonprofit">Pay Nonprofit dues</a>
+        </div>
+      </div>
+      <p class="center" style="margin-top:30px">Not sure which designation fits, or want to pay another way? <a href="mailto:info@papilliondba.com?subject=Membership%20dues">Email us</a>.</p>
     </div>
   </section>
 
