@@ -21,7 +21,7 @@ The website for the Papillion Business Association: Home (with a monthly Member 
 
 Anything that still needs real info shows up **highlighted in yellow** on the site. In the files it looks like `<mark class="todo">...</mark>`. Replace the whole thing, tags included, with your text.
 
-- [ ] Confirm the contact info in the footer (email, address, phone, Facebook). It was copied from papilliondba.com.
+- [ ] Contact info: the email is scolby@americanlegionpost32.com for now, and the phone is a placeholder (footer on every page). Switch both to the association's own email and number when they're ready. Use Ctrl+F (Cmd+F on Mac) to find `scolby@` and `Phone number` in each `.html` file.
 - [ ] Date, time and location for the State of the City Breakfast, once set (Events page and the home page events panel)
 - [ ] Location for each month's membership meeting after January (Events page)
 - [ ] 2027 dues amounts (Join page, in the Membership box and on each of the three dues cards)
