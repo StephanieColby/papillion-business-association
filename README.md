@@ -29,11 +29,12 @@ Anything that still needs real info shows up **highlighted in yellow** on the si
 - [ ] Membership form link, such as a Google Form (Join page)
 - [ ] Directory: all five members have logos and details. Confirm each member is OK being listed, and that the categories and descriptions are right.
 - [ ] Transparency page: bylaws, financials and Form 990 say "Coming soon", and the footer links are turned off. Turn them back on when there is something to post.
-- [ ] Board photos and bios, the Secretary's name, and each person's business link (Board page)
+- [ ] "Member since" year for each business (Directory page) and each board member (Board page)
+- [ ] Board: the date each officer was confirmed, photos (the cards show "Photo coming soon" until then), bios, the Secretary's name, and each person's business link (Board page)
 - [ ] First Member Spotlight: the home page shows "Coming soon" for now. When it's ready, fill in `spotlight-2027-01.html` and replace the coming-soon entry at the top of `spotlights.js`.
 - [ ] Optional: 2027 dates for the signature events (Events page)
 
-Tip: after you change `style.css` or `spotlights.js`, bump the number in `style.css?v=4` / `spotlights.js?v=4` at the top and bottom of each page (for example to `?v=5`) so visitors' browsers load the new version right away.
+Tip: after you change `style.css` or `spotlights.js`, bump the number in `style.css?v=7` / `spotlights.js?v=5` on each page (for example to `?v=8`) so visitors' browsers load the new version right away.
 
 Tip: the footer and the menu are copied on every page, so a change there has to be made in every `.html` file.
 
@@ -91,7 +92,7 @@ That's it. The home page automatically shows the newest spotlight, and every spo
 
 ## Update the Board page
 
-In `board.html`, each person is one `<div class="flip-card">` block. The front has the photo, role, name, and business. The back has the bio and a "Visit" button. Upload each photo to `images`, then change `images/board-placeholder.svg` to that photo's file name, and change the `#` in the Visit button to their website.
+In `board.html`, each person is one `<div class="flip-card">` block. The front has the photo, role, name, business, the date they were confirmed and the year they became a member. The back has the bio and a "Visit" button. Upload each photo to `images`, then change `images/board-photo-coming-soon.svg` to that photo's file name, and change the `#` in the Visit button to their website.
 
 ## Change the colors
 

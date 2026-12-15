@@ -267,7 +267,7 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 /* ---------- Board flip cards ---------- */
 .board-president { display: flex; justify-content: center; margin-top: 40px; }
 .board-grid { display: grid; gap: 26px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 30px; }
-.flip-card { perspective: 1200px; height: 400px; cursor: pointer; outline: none; }
+.flip-card { perspective: 1200px; height: 440px; cursor: pointer; outline: none; }
 .flip-card.president { width: 100%; max-width: 360px; height: 460px; }
 .flip-inner { position: relative; width: 100%; height: 100%; transition: transform .6s cubic-bezier(.2,.7,.2,1); transform-style: preserve-3d; }
 .flip-card:hover .flip-inner, .flip-card:focus .flip-inner, .flip-card.flipped .flip-inner { transform: rotateY(180deg); }
@@ -286,6 +286,7 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .president h3 { font-size: 1.6rem; }
 .role { margin: 0; font-weight: 800; text-transform: uppercase; letter-spacing: 0.12em; font-size: 0.78rem; color: var(--rust); }
 .org { margin: 2px 0 0; color: var(--muted); font-weight: 600; }
+.since { margin: 10px 0 0; font-size: 0.85rem; line-height: 1.5; color: var(--muted); font-weight: 600; }
 .hint { margin-top: 14px; font-size: 0.8rem; color: var(--blue); font-weight: 700; }
 .flip-back { transform: rotateY(180deg); background: linear-gradient(160deg, var(--blue), var(--night)); color: #E6EDF5; }
 .president .flip-back { background: linear-gradient(160deg, var(--monarch), var(--rust)); color: #fff; }
