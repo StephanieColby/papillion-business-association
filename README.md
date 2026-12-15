@@ -26,15 +26,15 @@ Anything that still needs real info shows up **highlighted in yellow** on the si
 - [ ] Location for each month's membership meeting after January (Events page)
 - [ ] 2027 dues amounts (Join page, in the Membership box and on each of the three dues cards)
 - [ ] Stripe Payment Links for the three dues buttons (Join page, see "Connect the dues buttons to Stripe" below)
-- [ ] Membership form link, such as a Google Form (Join page)
+- [ ] Join and dues buttons show "Coming January 1, 2027" for now. Turn them on with the Stripe links and the sign-up form link (Join page, see below)
 - [ ] Directory: all five members have logos and details. Confirm each member is OK being listed, and that the categories and descriptions are right.
 - [ ] Transparency page: bylaws, financials and Form 990 say "Coming soon", and the footer links are turned off. Turn them back on when there is something to post.
 - [ ] "Member since" year for each business (Directory page) and each board member (Board page)
-- [ ] Board: the date each officer was confirmed, photos (the cards show "Photo coming soon" until then), bios, the Secretary's name, and each person's business link (Board page)
+- [ ] Board: the date each officer was confirmed, photos (the cards show "Photo coming soon" until then), bios, the business for Paul McNerney (Secretary) and Emily Chilson (Member at Large), and each person's business link (Board page)
 - [ ] First Member Spotlight: the home page shows "Coming soon" for now. When it's ready, fill in `spotlight-2027-01.html` and replace the coming-soon entry at the top of `spotlights.js`.
 - [ ] Optional: 2027 dates for the signature events (Events page)
 
-Tip: after you change `style.css` or `spotlights.js`, bump the number in `style.css?v=7` / `spotlights.js?v=5` on each page (for example to `?v=8`) so visitors' browsers load the new version right away.
+Tip: after you change `style.css` or `spotlights.js`, bump the number in `style.css?v=8` / `spotlights.js?v=5` on each page (for example to `?v=9`) so visitors' browsers load the new version right away.
 
 Tip: the footer and the menu are copied on every page, so a change there has to be made in every `.html` file.
 
@@ -46,11 +46,15 @@ Tip: the footer and the menu are copied on every page, so a change there has to 
 
 ## Connect the dues buttons to Stripe
 
-The Join page has three dues buttons (Historic Downtown, Papillion Business, Nonprofit). Each one points to a placeholder like `#stripe-link-historic-downtown`. For each one:
+The Join page has three dues cards (Historic Downtown, Papillion Business, Nonprofit). Until online dues open, each card shows "Coming January 1, 2027" instead of a button. Just above that line is a note with the real button and a placeholder like `#stripe-link-historic-downtown`. For each card:
 
 1. In Stripe, create a Payment Link for that designation and copy it (it starts with `https://buy.stripe.com/`).
-2. In `join.html`, use Ctrl+F (Cmd+F on Mac) to find `#stripe-link-` and replace the placeholder with the link, keeping the quote marks.
-3. On the same card, replace the yellow `$ per year` with the amount, and fill in the yellow 2027 amounts in the Membership box above.
+2. In `join.html`, use Ctrl+F (Cmd+F on Mac) to find `Coming January 1, 2027` on that card.
+3. Replace that whole `<span class="btn soon">...</span>` line with the `<a class="btn" ...>` line from the note just above it.
+4. In the line you just pasted, replace `#stripe-link-...` with your Stripe link, keeping the quote marks.
+5. On the same card, replace the yellow `$ per year` with the amount, and fill in the yellow 2027 amounts in the Membership box above.
+
+The "Coming January 1, 2027" button in the orange band at the bottom of the Join page works the same way: swap it for the `<a class="btn light" ...>` line in its note, with your sign-up link in place of the `#`.
 
 ## Add a business to the directory
 

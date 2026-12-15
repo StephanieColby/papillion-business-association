@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="apple-touch-icon" href="images/favicon.png">
   <meta property="og:image" content="https://stephaniecolby.github.io/papillion-business-association/images/og-image.png">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
 
@@ -142,23 +142,26 @@
         <p><strong>Annual dues:</strong> set each year by the board, by designation. <mark class="todo">2027 amounts, once the board sets them</mark></p>
         <p><strong>Membership year:</strong> January 1 through December 31. Renewals are due January 1.</p>
         <p><strong>Your Delegate:</strong> each member business names one person as its main contact, who also votes on its behalf.</p>
-        <p><strong>How to pay:</strong> online by card, with the buttons below.</p>
+        <p><strong>How to pay:</strong> online by card, starting January 1, 2027.</p>
       </div>
     </div>
   </section>
 
   <!-- ===== PAY YOUR DUES (Stripe) =====
-       Each button below goes to a Stripe Payment Link. To connect one:
+       Until online dues open, each card shows "Coming January 1, 2027"
+       instead of a button. To connect one:
        1. In Stripe, create a Payment Link for that designation.
        2. Copy the link (it starts with https://buy.stripe.com/).
-       3. Replace the matching #stripe-link-... below with it, keeping the quote marks.
-       4. Replace the yellow dues line on that card with the amount, for example "$100 per year".
+       3. On that card, replace the <span class="btn soon">...</span> line with
+          the <a class="btn" ...> line written in the note just above it.
+       4. In that line, replace #stripe-link-... with the Stripe link, keeping the quote marks.
+       5. Replace the yellow dues line on that card with the amount, for example "$100 per year".
        Don't put a price here until it matches the price in Stripe. -->
   <section id="dues">
     <div class="wrap">
       <div class="center">
         <h2>Pay your dues online</h2>
-        <p class="lead">Pick your designation and pay securely by card. Once you've paid, a board member will reach out to welcome you and set up your directory listing.</p>
+        <p class="lead">Online dues payment opens January 1, 2027. Pick your designation and pay securely by card. Once you've paid, a board member will reach out to welcome you and set up your directory listing.</p>
       </div>
       <div class="grid">
         <div class="card feature">
@@ -166,21 +169,30 @@
           <h3>Historic Downtown</h3>
           <p>Businesses in Papillion's historic downtown.</p>
           <p><strong>Dues:</strong> <mark class="todo">$ per year</mark></p>
-          <a class="btn" href="#stripe-link-historic-downtown">Pay Historic Downtown dues</a>
+          <!-- When this Stripe link is ready, replace the next line with:
+               <a class="btn" href="#stripe-link-historic-downtown">Pay Historic Downtown dues</a>
+               and put the Stripe link in place of #stripe-link-historic-downtown -->
+          <span class="btn soon">Coming January 1, 2027</span>
         </div>
         <div class="card feature">
           <div class="icon">&#127978;</div>
           <h3>Papillion Business</h3>
           <p>Businesses anywhere else in Papillion.</p>
           <p><strong>Dues:</strong> <mark class="todo">$ per year</mark></p>
-          <a class="btn" href="#stripe-link-papillion-business">Pay Papillion Business dues</a>
+          <!-- When this Stripe link is ready, replace the next line with:
+               <a class="btn" href="#stripe-link-papillion-business">Pay Papillion Business dues</a>
+               and put the Stripe link in place of #stripe-link-papillion-business -->
+          <span class="btn soon">Coming January 1, 2027</span>
         </div>
         <div class="card feature">
           <div class="icon">&#128153;</div>
           <h3>Nonprofit</h3>
           <p>Nonprofit organizations serving Papillion.</p>
           <p><strong>Dues:</strong> <mark class="todo">$ per year</mark></p>
-          <a class="btn" href="#stripe-link-nonprofit">Pay Nonprofit dues</a>
+          <!-- When this Stripe link is ready, replace the next line with:
+               <a class="btn" href="#stripe-link-nonprofit">Pay Nonprofit dues</a>
+               and put the Stripe link in place of #stripe-link-nonprofit -->
+          <span class="btn soon">Coming January 1, 2027</span>
         </div>
       </div>
       <p class="center" style="margin-top:30px">Not sure which designation fits, or want to pay another way? <a href="mailto:info@papilliondba.com?subject=Membership%20dues">Email us</a>.</p>
@@ -190,10 +202,12 @@
   <div class="cta-band">
     <div class="wrap">
       <h2>Ready to help build it?</h2>
-      <p>Fill out our short membership form and a board member will reach out. Or come to a membership meeting as our guest first.</p>
+      <p>Online sign-up opens January 1, 2027, and a board member will reach out once you join. Or come to a membership meeting as our guest first.</p>
       <div class="btn-row">
-        <!-- Replace the # below with the link to your Google Form (or other sign-up form). -->
-        <a class="btn light" href="#"><mark class="todo">Membership form link</mark></a>
+        <!-- When the sign-up form is ready, replace the next line with:
+             <a class="btn light" href="#">Join now</a>
+             and put the form's link (such as a Google Form or Stripe link) in place of the # -->
+        <span class="btn light soon">Coming January 1, 2027</span>
         <a class="btn light" href="mailto:info@papilliondba.com?subject=Membership">Email us</a>
       </div>
     </div>

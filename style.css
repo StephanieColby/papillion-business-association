@@ -118,6 +118,8 @@ nav a.nav-cta:hover { background: var(--rust); }
 .btn.ghost:hover { background: var(--night); color: #fff; }
 .btn.light { background: #fff; color: var(--night); border-color: #fff; }
 .btn.light:hover { background: var(--sun); border-color: var(--sun); }
+.btn.soon, .btn.soon:hover { background: transparent; color: var(--night); border: 2px dashed var(--monarch); cursor: default; transform: none; }
+.cta-band .btn.soon, .cta-band .btn.soon:hover { color: #fff; border-color: #fff; }
 .btn-row { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
 
 /* ---------- Sections & cards ---------- */
