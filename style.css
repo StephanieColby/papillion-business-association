@@ -562,3 +562,9 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
   .biz-logo .biz-name { font-size: 0.85rem; }
   .biz-logo .biz-hours { font-size: 0.72rem; }
 }
+/* Wider, landscape cards so wide logos fit */
+.lineup { grid-template-columns: repeat(auto-fill, minmax(185px, 1fr)); }
+.biz-logo { aspect-ratio: auto; min-height: 210px; }
+.biz-logo img { width: 94%; height: 105px; max-height: none; flex: 0 0 auto; margin: 6px 0 auto; }
+@media (max-width: 640px) { .lineup { grid-template-columns: repeat(2, 1fr); } .biz-logo { min-height: 180px; } .biz-logo img { height: 80px; } }
+.biz { display: flex; flex-direction: column; } .biz-logo { flex: 1; }
