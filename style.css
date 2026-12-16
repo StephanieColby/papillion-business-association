@@ -272,7 +272,7 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .flip-card { perspective: 1200px; height: 440px; cursor: pointer; outline: none; }
 .flip-card.president { width: 100%; max-width: 360px; height: 460px; }
 .flip-inner { position: relative; width: 100%; height: 100%; transition: transform .6s cubic-bezier(.2,.7,.2,1); transform-style: preserve-3d; }
-.flip-card:hover .flip-inner, .flip-card:focus .flip-inner, .flip-card.flipped .flip-inner { transform: rotateY(180deg); }
+.flip-card:hover .flip-inner, .flip-card:focus-visible .flip-inner, .flip-card.flipped .flip-inner { transform: rotateY(180deg); }
 .flip-front, .flip-back {
   position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
   border-radius: 26px; padding: 30px 24px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
@@ -437,7 +437,7 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .biz:nth-child(5n+4) { --c: var(--sky); }
 .biz:nth-child(5n+5) { --c: var(--rust); }
 .biz-name { text-align: center; margin-top: 12px; font-weight: 800; color: var(--night); font-size: 0.98rem; }
-.biz:hover .biz-logo, .biz:focus-within .biz-logo, .biz.open .biz-logo {
+.biz:hover .biz-logo, .biz:focus-visible .biz-logo, .biz:has(:focus-visible) .biz-logo, .biz.open .biz-logo {
   transform: rotateX(0) rotateY(0) translate(-4px, -8px) scale(1.04);
   box-shadow: 14px 16px 0 var(--c, var(--monarch)), 0 24px 34px rgba(11,46,79,0.2);
 }
@@ -448,7 +448,7 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
   opacity: 0; visibility: hidden; transform: translate(-50%, 10px) scale(0.92); transform-origin: top center;
   transition: opacity .2s ease, transform .2s ease, visibility .2s;
 }
-.biz:hover .biz-pop, .biz:focus-within .biz-pop, .biz.open .biz-pop { opacity: 1; visibility: visible; transform: translate(-50%, 0) scale(1); }
+.biz:hover .biz-pop, .biz:focus-visible .biz-pop, .biz:has(:focus-visible) .biz-pop, .biz.open .biz-pop { opacity: 1; visibility: visible; transform: translate(-50%, 0) scale(1); }
 .biz-pop h3 { color: #fff; margin: 4px 0 8px; font-size: 1.25rem; }
 .biz-pop p { margin: 4px 0; font-size: 0.95rem; }
 .biz-pop .tag { background: var(--c, var(--monarch)); color: var(--night); }
@@ -497,7 +497,7 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .president .flip-front { --pop: var(--monarch); box-shadow: 14px 14px 0 var(--monarch), 0 24px 44px rgba(232,115,28,0.3); }
 .flip-back { border: 3px solid var(--night); }
 .biz-logo { box-shadow: 12px 12px 0 var(--c, var(--monarch)), 0 18px 30px rgba(11,46,79,0.2); }
-.biz:hover .biz-logo, .biz:focus-within .biz-logo, .biz.open .biz-logo { box-shadow: 18px 20px 0 var(--c, var(--monarch)), 0 28px 40px rgba(11,46,79,0.25); }
+.biz:hover .biz-logo, .biz:focus-visible .biz-logo, .biz:has(:focus-visible) .biz-logo, .biz.open .biz-logo { box-shadow: 18px 20px 0 var(--c, var(--monarch)), 0 28px 40px rgba(11,46,79,0.25); }
 .events-panel { border: 3px solid var(--night); box-shadow: 18px 18px 0 var(--monarch), 0 28px 54px rgba(0,0,0,0.28); }
 .spot-feature, .card.center { --pop: var(--sun); }
 @media (prefers-reduced-motion: reduce) { .card, .stat { transition: none; } }
@@ -524,9 +524,13 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .biz-pop .biz-details { border-left: 1px solid rgba(255,255,255,0.15); padding-left: 22px; margin-top: 34px; }
 .biz.pop-left .biz-pop { left: -10px; transform: translate(0, 10px) scale(0.92); transform-origin: top left; }
 .biz.pop-right .biz-pop { left: auto; right: -10px; transform: translate(0, 10px) scale(0.92); transform-origin: top right; }
-.biz.pop-left:hover .biz-pop, .biz.pop-left:focus-within .biz-pop, .biz.pop-left.open .biz-pop,
-.biz.pop-right:hover .biz-pop, .biz.pop-right:focus-within .biz-pop, .biz.pop-right.open .biz-pop { transform: translate(0, 0) scale(1); }
+.biz.pop-left:hover .biz-pop, .biz.pop-left:focus-visible .biz-pop, .biz.pop-left:has(:focus-visible) .biz-pop, .biz.pop-left.open .biz-pop,
+.biz.pop-right:hover .biz-pop, .biz.pop-right:focus-visible .biz-pop, .biz.pop-right:has(:focus-visible) .biz-pop, .biz.pop-right.open .biz-pop { transform: translate(0, 0) scale(1); }
 @media (max-width: 700px) {
   .biz-pop { width: min(88vw, 340px); grid-template-columns: 1fr; }
   .biz-pop .biz-details { border-left: 0; padding-left: 0; margin-top: 4px; border-top: 1px solid rgba(255,255,255,0.15); padding-top: 8px; }
 }
+
+/* Hover on computers, tap on phones */
+.on-touch { display: none; }
+@media (hover: none) { .on-hover { display: none; } .on-touch { display: inline; } }
