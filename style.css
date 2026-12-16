@@ -518,3 +518,15 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .dues-card .icon { margin-left: auto; margin-right: auto; }
 .dues-grid .dues-card { max-width: none; margin: 0; }
 #dues .fine-print { font-size: 0.85rem; opacity: 0.75; }
+
+/* Directory pop-out: wide, two columns (about | details) */
+.biz-pop { width: min(680px, 92vw); display: grid; grid-template-columns: 1.8fr 1fr; gap: 6px 26px; align-items: start; }
+.biz-pop .biz-details { border-left: 1px solid rgba(255,255,255,0.15); padding-left: 22px; margin-top: 34px; }
+.biz.pop-left .biz-pop { left: -10px; transform: translate(0, 10px) scale(0.92); transform-origin: top left; }
+.biz.pop-right .biz-pop { left: auto; right: -10px; transform: translate(0, 10px) scale(0.92); transform-origin: top right; }
+.biz.pop-left:hover .biz-pop, .biz.pop-left:focus-within .biz-pop, .biz.pop-left.open .biz-pop,
+.biz.pop-right:hover .biz-pop, .biz.pop-right:focus-within .biz-pop, .biz.pop-right.open .biz-pop { transform: translate(0, 0) scale(1); }
+@media (max-width: 700px) {
+  .biz-pop { width: min(88vw, 340px); grid-template-columns: 1fr; }
+  .biz-pop .biz-details { border-left: 0; padding-left: 0; margin-top: 4px; border-top: 1px solid rgba(255,255,255,0.15); padding-top: 8px; }
+}
