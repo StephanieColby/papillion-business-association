@@ -540,3 +540,25 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .biz-hours::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #B8461F; margin-right: 6px; vertical-align: middle; }
 .biz-hours.is-open { color: #2E7D32; }
 .biz-hours.is-open::before { background: #2E7D32; }
+
+/* Directory: name and hours inside the logo card */
+.biz-logo { aspect-ratio: 4 / 5; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 14px 12px 14px; }
+.biz-logo img { width: 86%; height: auto; flex: 1 1 auto; min-height: 0; max-height: 68%; object-fit: contain; }
+.biz-logo .initials { flex: 1; display: grid; place-items: center; }
+.biz-logo .biz-name { margin-top: auto; padding-top: 8px; border-top: 2px dashed var(--line); width: 100%; font-size: 0.95rem; line-height: 1.25; }
+.biz-logo .biz-hours { font-size: 0.8rem; }
+.biz-pop { top: calc(100% + 4px); }
+/* Search row with Open now filter */
+.search-row { display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; }
+.search-row .search { margin: 0; }
+.open-now-btn { font: inherit; font-weight: 800; border: 2px solid #2E7D32; color: #2E7D32; background: #fff; border-radius: 999px; padding: 10px 20px; cursor: pointer; }
+.open-now-btn::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: #2E7D32; margin-right: 8px; vertical-align: middle; }
+.open-now-btn.on { background: #2E7D32; color: #fff; }
+.open-now-btn.on::before { background: #fff; }
+.biz-logo img { margin: auto 0; }
+@media (max-width: 640px) {
+  .lineup { grid-template-columns: repeat(2, 1fr); gap: 26px 18px; }
+  .biz-logo { padding: 10px 8px; }
+  .biz-logo .biz-name { font-size: 0.85rem; }
+  .biz-logo .biz-hours { font-size: 0.72rem; }
+}
