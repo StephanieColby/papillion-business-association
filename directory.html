@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="apple-touch-icon" href="images/favicon.png">
   <meta property="og:image" content="https://stephaniecolby.github.io/papillion-business-association/images/og-image.png">
-  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 
@@ -40,7 +40,7 @@
   <section>
     <div class="wrap">
       <div class="center">
-        <p class="lead">Hover over (or tap) a logo to meet the business.</p>
+        <p class="lead"><span class="on-hover">Hover over a logo to meet the business.</span><span class="on-touch">Tap a logo to meet the business.</span></p>
         <input class="search" id="search" type="search" placeholder="Search by name or category..." aria-label="Search the directory">
       </div>
 
@@ -154,6 +154,7 @@
   <!-- Search, and tap-to-open on phones. No need to edit this. -->
   <script>
     var tiles = document.querySelectorAll('#directory .biz');
+    var touchOnly = window.matchMedia('(hover: none)').matches;
     // Keep the wide pop-out on screen: anchor it left or right near the page edges.
     function place(t) {
       var pop = t.querySelector('.biz-pop'); if (!pop) return;
@@ -176,6 +177,7 @@
     });
     tiles.forEach(function (t) {
       t.querySelector('.biz-logo').addEventListener('click', function (e) {
+        if (!touchOnly) return; // desktop: hover only
         e.stopPropagation();
         var wasOpen = t.classList.contains('open');
         tiles.forEach(function (x) { x.classList.remove('open'); });

@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="apple-touch-icon" href="images/favicon.png">
   <meta property="og:image" content="https://stephaniecolby.github.io/papillion-business-association/images/og-image.png">
-  <link rel="stylesheet" href="style.css?v=11">
+  <link rel="stylesheet" href="style.css?v=12">
 </head>
 <body>
 
@@ -42,7 +42,7 @@
       <div class="center">
         <p class="eyebrow">2027 Executive Board</p>
         <h2>Meet the people behind the plan</h2>
-        <p class="lead">Tap or hover over a card to read more.</p>
+        <p class="lead"><span class="on-hover">Hover over a card to read more.</span><span class="on-touch">Tap a card to read more.</span></p>
       </div>
 
       <!-- =========================================================
@@ -64,7 +64,7 @@
             <h3>Stephanie Colby</h3>
             <p class="org">American Legion Post 32</p>
             <p class="since">Confirmed <mark class="todo">date</mark><br>Member since 2024</p>
-            <span class="hint">Tap to read more &#8635;</span>
+            <span class="hint"><span class="on-hover">Hover to read more</span><span class="on-touch">Tap to read more</span> &#8635;</span>
           </div>
           <div class="flip-back">
             <p class="role">President</p>
@@ -85,7 +85,7 @@
             <h3>Alicia Jones</h3>
             <p class="org">Don's Auto Repair</p>
             <p class="since">Confirmed <mark class="todo">date</mark></p>
-            <span class="hint">Tap to read more &#8635;</span>
+            <span class="hint"><span class="on-hover">Hover to read more</span><span class="on-touch">Tap to read more</span> &#8635;</span>
           </div>
           <div class="flip-back">
             <p class="role">Vice President</p>
@@ -105,7 +105,7 @@
             <h3>Joe Hunter</h3>
             <p class="org">Moving Veterans Forward</p>
             <p class="since">Confirmed <mark class="todo">date</mark></p>
-            <span class="hint">Tap to read more &#8635;</span>
+            <span class="hint"><span class="on-hover">Hover to read more</span><span class="on-touch">Tap to read more</span> &#8635;</span>
           </div>
           <div class="flip-back">
             <p class="role">Treasurer</p>
@@ -125,7 +125,7 @@
             <h3>Paul McNerney</h3>
             <p class="org"><mark class="todo">Business</mark></p>
             <p class="since">Confirmed <mark class="todo">date</mark></p>
-            <span class="hint">Tap to read more &#8635;</span>
+            <span class="hint"><span class="on-hover">Hover to read more</span><span class="on-touch">Tap to read more</span> &#8635;</span>
           </div>
           <div class="flip-back">
             <p class="role">Secretary</p>
@@ -145,7 +145,7 @@
             <h3>Emily Chilson</h3>
             <p class="org"><mark class="todo">Business</mark></p>
             <p class="since">Confirmed <mark class="todo">date</mark></p>
-            <span class="hint">Tap to read more &#8635;</span>
+            <span class="hint"><span class="on-hover">Hover to read more</span><span class="on-touch">Tap to read more</span> &#8635;</span>
           </div>
           <div class="flip-back">
             <p class="role">Member at Large</p>
@@ -165,7 +165,7 @@
             <h3>Lisa Gingerich</h3>
             <p class="org">Monarch Makers</p>
             <p class="since">Confirmed <mark class="todo">date</mark></p>
-            <span class="hint">Tap to read more &#8635;</span>
+            <span class="hint"><span class="on-hover">Hover to read more</span><span class="on-touch">Tap to read more</span> &#8635;</span>
           </div>
           <div class="flip-back">
             <p class="role">Past President</p>
@@ -200,10 +200,11 @@
     </div>
   </div>
 
-  <!-- Lets visitors tap a card to flip it on phones. No need to edit this. -->
+  <!-- Phones: tap a card to flip it. Computers: hover only. No need to edit this. -->
   <script>
     document.querySelectorAll('.flip-card').forEach(function (card) {
       card.addEventListener('click', function (e) {
+        if (!window.matchMedia('(hover: none)').matches) return; // desktop: hover only
         if (e.target.closest('a')) return;
         card.classList.toggle('flipped');
       });
