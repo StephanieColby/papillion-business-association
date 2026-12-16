@@ -508,3 +508,13 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 /* current DBA logo in header and footer (black text needs a light chip) */
 .logo img, .site-header.bold .logo img { width: auto; height: 68px; transform: none; background: #fff; padding: 6px 12px; border-radius: 12px; box-shadow: 4px 4px 0 var(--sun); }
 .footer-logo { display: block; height: 70px; width: auto; background: #fff; padding: 8px 14px; border-radius: 12px; margin-bottom: 12px; }
+
+/* Join page: single dues card with Stripe button */
+.dues-card { max-width: 520px; margin: 30px auto 0; text-align: center; }
+.dues-card .dues-price { font-size: 1.3rem; margin: 4px 0 10px; }
+.dues-card .dues-price strong { font-family: var(--display); font-size: 2.6rem; color: var(--monarch); }
+.dues-card .btn { margin: 10px 0 6px; font-size: 1.1rem; padding: 14px 34px; }
+.dues-card .fine-print { font-size: 0.85rem; opacity: 0.75; margin-top: 12px; }
+.dues-card .icon { margin-left: auto; margin-right: auto; }
+.dues-grid .dues-card { max-width: none; margin: 0; }
+#dues .fine-print { font-size: 0.85rem; opacity: 0.75; }
