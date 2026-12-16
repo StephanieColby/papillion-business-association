@@ -516,3 +516,5 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .dues-card .btn { margin: 10px 0 6px; font-size: 1.1rem; padding: 14px 34px; }
 .dues-card .fine-print { font-size: 0.85rem; opacity: 0.75; margin-top: 12px; }
 .dues-card .icon { margin-left: auto; margin-right: auto; }
+.dues-grid .dues-card { max-width: none; margin: 0; }
+#dues .fine-print { font-size: 0.85rem; opacity: 0.75; }
