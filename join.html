@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="apple-touch-icon" href="images/favicon.png">
   <meta property="og:image" content="https://stephaniecolby.github.io/papillion-business-association/images/og-image.png">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 
@@ -147,54 +147,30 @@
   </section>
 
   <!-- ===== PAY YOUR DUES (Stripe) =====
-       Until online dues open, each card shows "Coming January 1, 2027"
-       instead of a button. To connect one:
-       1. In Stripe, create a Payment Link for that designation.
-       2. Copy the link (it starts with https://buy.stripe.com/).
-       3. On that card, replace the <span class="btn soon">...</span> line with
-          the <a class="btn" ...> line written in the note just above it.
-       4. In that line, replace #stripe-link-... with the Stripe link, keeping the quote marks.
-       5. Replace the yellow dues line on that card with the amount, for example "$100 per year".
-       Don't put a price here until it matches the price in Stripe. -->
+       One button for all designations: 2027 dues are the same for everyone.
+       The button opens Stripe's secure checkout, where the member picks
+       their designation. Dues renew automatically each year.
+       TO TURN IT ON: replace #stripe-payment-link (in the href below) with the
+       Payment Link from Stripe (it starts with https://buy.stripe.com/),
+       keep the quote marks, and delete the yellow note under the button.
+       If the price in Stripe changes, change "$75" here to match. -->
   <section id="dues">
     <div class="wrap">
       <div class="center">
         <h2>Pay your dues online</h2>
-        <p class="lead">Online dues payment opens January 1, 2027. Pick your designation and pay securely by card. Once you've paid, a board member will reach out to welcome you and set up your directory listing.</p>
+        <p class="lead">Pay securely by card in about a minute. Once you've paid, a board member will reach out to welcome you and set up your directory listing.</p>
       </div>
-      <div class="grid">
-        <div class="card feature">
-          <div class="icon">&#127963;&#65039;</div>
-          <h3>Historic Downtown</h3>
-          <p>Businesses in Papillion's historic downtown.</p>
-          <p><strong>Dues:</strong> <mark class="todo">$ per year</mark></p>
-          <!-- When this Stripe link is ready, replace the next line with:
-               <a class="btn" href="#stripe-link-historic-downtown">Pay Historic Downtown dues</a>
-               and put the Stripe link in place of #stripe-link-historic-downtown -->
-          <span class="btn soon">Coming January 1, 2027</span>
-        </div>
-        <div class="card feature">
-          <div class="icon">&#127978;</div>
-          <h3>Papillion Business</h3>
-          <p>Businesses anywhere else in Papillion.</p>
-          <p><strong>Dues:</strong> <mark class="todo">$ per year</mark></p>
-          <!-- When this Stripe link is ready, replace the next line with:
-               <a class="btn" href="#stripe-link-papillion-business">Pay Papillion Business dues</a>
-               and put the Stripe link in place of #stripe-link-papillion-business -->
-          <span class="btn soon">Coming January 1, 2027</span>
-        </div>
-        <div class="card feature">
-          <div class="icon">&#128153;</div>
-          <h3>Nonprofit</h3>
-          <p>Nonprofit organizations serving Papillion.</p>
-          <p><strong>Dues:</strong> <mark class="todo">$ per year</mark></p>
-          <!-- When this Stripe link is ready, replace the next line with:
-               <a class="btn" href="#stripe-link-nonprofit">Pay Nonprofit dues</a>
-               and put the Stripe link in place of #stripe-link-nonprofit -->
-          <span class="btn soon">Coming January 1, 2027</span>
-        </div>
+      <div class="card feature dues-card">
+        <div class="icon">&#129419;</div>
+        <h3>Annual membership</h3>
+        <p class="dues-price"><strong>$75</strong> per year</p>
+        <p>Same dues for every designation: Historic Downtown, Papillion Business, or Nonprofit. You'll pick yours at checkout.</p>
+        <p><strong>Renews automatically</strong> each year, so your membership never lapses. You'll get an email receipt every time, and you can cancel anytime.</p>
+        <a class="btn" href="#stripe-payment-link" target="_blank" rel="noopener">Pay $75 dues</a>
+        <p><mark class="todo">Stripe Payment Link goes on this button</mark></p>
+        <p class="fine-print">Payments are handled by Stripe. We never see or store your card number.</p>
       </div>
-      <p class="center" style="margin-top:30px">Not sure which designation fits, or want to pay another way? <a href="mailto:scolby@americanlegionpost32.com?subject=Membership%20dues">Email us</a>.</p>
+      <p class="center" style="margin-top:30px">Not sure which designation fits, or want to pay another way? <a href="mailto:papilliondba@gmail.com?subject=Membership%20dues">Email us</a>.</p>
     </div>
   </section>
 
