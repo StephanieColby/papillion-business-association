@@ -534,3 +534,9 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 /* Hover on computers, tap on phones */
 .on-touch { display: none; }
 @media (hover: none) { .on-hover { display: none; } .on-touch { display: inline; } }
+
+/* Directory: live hours under the business name */
+.biz-hours { text-align: center; font-size: 0.85rem; font-weight: 700; color: var(--muted); margin-top: 4px; }
+.biz-hours::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #B8461F; margin-right: 6px; vertical-align: middle; }
+.biz-hours.is-open { color: #2E7D32; }
+.biz-hours.is-open::before { background: #2E7D32; }

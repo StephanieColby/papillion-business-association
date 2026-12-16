@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="apple-touch-icon" href="images/favicon.png">
   <meta property="og:image" content="https://stephaniecolby.github.io/papillion-business-association/images/og-image.png">
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 
@@ -52,6 +52,11 @@
              matching </div>, paste it below the last one, and change the text.
              LOGO: upload the logo to the images folder, then replace
              <span class="initials">AB</span> with <img src="images/their-logo.png" alt="">
+             HOURS (optional): add data-hours to the <div class="biz"> line, like
+             data-hours="mon 8:00-17:30, tue 8:00-17:30, fri 8:00-17:00"
+             (24-hour times, Central time; leave a day out if they're closed).
+             The tile then shows "Open now until 5:30 PM" or "Opens Monday at 8 AM".
+             Leave data-hours off if their hours aren't known.
              ========================================================= -->
 
         <div class="biz" tabindex="0">
@@ -72,7 +77,7 @@
           </div>
         </div>
 
-        <div class="biz" tabindex="0">
+        <div class="biz" tabindex="0" data-hours="mon 8:00-17:30, tue 8:00-17:30, wed 8:00-17:30, thu 8:00-17:30, fri 8:00-17:00">
           <div class="biz-logo"><img src="images/logo-dons-auto-repair.webp" alt="Don's Auto Repair logo"></div>
           <div class="biz-name">Don's Auto Repair</div>
           <div class="biz-pop">
@@ -155,6 +160,46 @@
   <script>
     var tiles = document.querySelectorAll('#directory .biz');
     var touchOnly = window.matchMedia('(hover: none)').matches;
+    // Live hours, in Papillion (Central) time, for tiles that have data-hours.
+    (function () {
+      var DAYS = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
+      var NAMES = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+      function fmt(min) {
+        var h = Math.floor(min / 60), m = min % 60, ap = h >= 12 ? 'PM' : 'AM', h12 = h % 12 || 12;
+        return h12 + (m ? ':' + String(m).padStart(2, '0') : '') + ' ' + ap;
+      }
+      function toMin(t) { var p = t.split(':'); return (+p[0]) * 60 + (+(p[1] || 0)); }
+      function nowCentral() {
+        var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date());
+        var o = {}; parts.forEach(function (x) { o[x.type] = x.value; });
+        return { day: DAYS.indexOf(o.weekday.toLowerCase().slice(0, 3)), min: (+o.hour) * 60 + (+o.minute) };
+      }
+      function status(spec) {
+        var hours = {};
+        spec.split(',').forEach(function (part) {
+          var bits = part.trim().split(/\s+/); if (bits.length < 2) return;
+          var r = bits[1].split('-'); hours[DAYS.indexOf(bits[0].toLowerCase())] = [toMin(r[0]), toMin(r[1])];
+        });
+        var n = nowCentral(), today = hours[n.day];
+        if (today && n.min >= today[0] && n.min < today[1]) return { open: true, text: 'Open now until ' + fmt(today[1]) };
+        if (today && n.min < today[0]) return { open: false, text: 'Closed now, opens today at ' + fmt(today[0]) };
+        for (var i = 1; i <= 7; i++) {
+          var d = (n.day + i) % 7;
+          if (hours[d]) return { open: false, text: 'Closed now, opens ' + (i === 1 ? 'tomorrow' : NAMES[d]) + ' at ' + fmt(hours[d][0]) };
+        }
+        return null;
+      }
+      function update() {
+        tiles.forEach(function (t) {
+          var spec = t.getAttribute('data-hours'); if (!spec) return;
+          var st = status(spec); if (!st) return;
+          var el = t.querySelector('.biz-hours');
+          if (!el) { el = document.createElement('div'); el.className = 'biz-hours'; t.querySelector('.biz-name').after(el); }
+          el.textContent = st.text; el.classList.toggle('is-open', st.open);
+        });
+      }
+      update(); setInterval(update, 60000);
+    })();
     // Keep the wide pop-out on screen: anchor it left or right near the page edges.
     function place(t) {
       var pop = t.querySelector('.biz-pop'); if (!pop) return;
