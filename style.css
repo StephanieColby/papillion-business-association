@@ -557,3 +557,7 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .join-steps p { margin: 0; }
 .sources { max-width: 860px; margin-left: auto; margin-right: auto; }
 .research-grid .fine-print { font-size: 0.82rem; color: var(--muted); margin-top: 10px; }
+
+/* Board cards: one even navy outline (no colored top edge), all the same height */
+.board-grid .flip-card:nth-child(n) .flip-front { border: 3px solid var(--night); }
+.flip-card.president { height: 440px; }
