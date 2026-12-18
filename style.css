@@ -558,6 +558,10 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .sources { max-width: 860px; margin-left: auto; margin-right: auto; }
 .research-grid .fine-print { font-size: 0.82rem; color: var(--muted); margin-top: 10px; }
 
+/* Board cards: one even navy outline (no colored top edge), all the same height */
+.board-grid .flip-card:nth-child(n) .flip-front { border: 3px solid var(--night); }
+.flip-card.president { height: 440px; }
+
 /* Directory: name and hours inside the logo card */
 .biz-logo { aspect-ratio: 4 / 5; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 14px 12px 14px; }
 .biz-logo img { width: 86%; height: auto; flex: 1 1 auto; min-height: 0; max-height: 68%; object-fit: contain; }
