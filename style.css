@@ -604,7 +604,3 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 /* Footer bottom row */
 .footer-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
 .footer-bottom p { margin: 0; }
-
-/* Cream design-credit banner along the very bottom */
-.credit-banner { background: #F7F2E8; display: flex; justify-content: center; align-items: center; padding: 10px 16px; }
-.credit-banner img { display: block; width: 230px; height: auto; }
