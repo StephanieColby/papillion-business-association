@@ -110,3 +110,9 @@ At the top of `style.css` are the colors, taken from the City of Papillion logo 
 3. Go to **Settings > Pages**. Under "Build and deployment", set Source to **Deploy from a branch**, branch **main**, folder **/ (root)**, and click Save.
 4. After a minute or two the site is live at `https://YOUR-USERNAME.github.io/pdba-website/`.
 5. Later, you can connect a custom domain (papilliondba.com) in the same Settings > Pages screen.
+
+## Search (SEO)
+
+- Every page has its own title and description in its `<head>`. Directory, Home and Events also carry structured data (the `application/ld+json` blocks) that tells Google each member's category, address, phone and hours. When you change a member's details in the directory, change them in that block too.
+- `sitemap.xml` lists the public pages. `robots.txt` points search engines to it.
+- **When the site moves to papilliondba.com**, find and replace `https://stephaniecolby.github.io/papillion-business-association/` with `https://papilliondba.com/` in every `.html` file, `sitemap.xml` and `robots.txt`, then submit `https://papilliondba.com/sitemap.xml` in Google Search Console.
