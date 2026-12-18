@@ -72,7 +72,7 @@
           <input type="hidden" name="from_name" value="PBA Member Survey">
           <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off">
 
-          <p>We're building what the Papillion Business Association can be in 2027, and we want it shaped by the people who run Papillion's businesses and nonprofits. Only the first question is required. Thank you for your time and your ideas.</p>
+          <p>We're building what the Papillion Business Association can be in 2027, and we want it shaped by the people who run Papillion's businesses and nonprofits. This survey is anonymous: we don't ask for your name or business, and only the first question is required. If you'd like us to follow up, you can leave your contact information at the end. Thank you for your time and your ideas.</p>
 
           <h3>About you</h3>
 
@@ -84,19 +84,14 @@
           </fieldset>
 
           <fieldset>
-            <label class="q" for="biz">2. Business or organization name <span class="hint">(optional)</span></label>
-            <input type="text" id="biz" name="Business">
-          </fieldset>
-
-          <fieldset>
-            <legend>3. Where is your business located?</legend>
+            <legend>2. Where is your business located?</legend>
             <label class="opt"><input type="radio" name="Location" value="Historic downtown Papillion"> Historic downtown Papillion</label>
             <label class="opt"><input type="radio" name="Location" value="Elsewhere in Papillion"> Elsewhere in Papillion</label>
             <label class="opt"><input type="radio" name="Location" value="Outside Papillion"> Outside Papillion</label>
           </fieldset>
 
           <fieldset>
-            <legend>4. What kind of business or organization?</legend>
+            <legend>3. What kind of business or organization?</legend>
             <label class="opt"><input type="radio" name="Type" value="Retail"> Retail</label>
             <label class="opt"><input type="radio" name="Type" value="Restaurant, bar or cafe"> Restaurant, bar or cafe</label>
             <label class="opt"><input type="radio" name="Type" value="Professional services"> Professional services</label>
@@ -109,7 +104,7 @@
           <h3>What we can be</h3>
 
           <fieldset data-max="3">
-            <legend>5. Which of these would be most valuable to you? <span class="hint">Pick up to 3.</span></legend>
+            <legend>4. Which of these would be most valuable to you? <span class="hint">Pick up to 3.</span></legend>
             <label class="opt"><input type="checkbox" name="Most valuable" value="Promotion on Facebook and the website directory"> Promotion on our Facebook page and website directory</label>
             <label class="opt"><input type="checkbox" name="Most valuable" value="Events that bring customers to members"> Events that bring customers to member businesses</label>
             <label class="opt"><input type="checkbox" name="Most valuable" value="Networking with other owners"> Networking with other owners</label>
@@ -120,7 +115,7 @@
           </fieldset>
 
           <fieldset>
-            <legend>6. What kinds of events would you like us to host or support?</legend>
+            <legend>5. What kinds of events would you like us to host or support?</legend>
             <label class="opt"><input type="checkbox" name="Events" value="Networking mornings or mixers"> Networking mornings or after-hours mixers</label>
             <label class="opt"><input type="checkbox" name="Events" value="Seasonal shopping or open-house events"> Seasonal shopping or open-house events</label>
             <label class="opt"><input type="checkbox" name="Events" value="Workshops and speakers"> Workshops and speakers</label>
@@ -131,11 +126,23 @@
           </fieldset>
 
           <fieldset>
-            <legend>7. When can you most easily attend a meeting?</legend>
+            <legend>6. When can you most easily attend a meeting?</legend>
             <label class="opt"><input type="checkbox" name="Meeting times" value="Before opening (7:30 to 9 am)"> Before opening (7:30 to 9 am)</label>
             <label class="opt"><input type="checkbox" name="Meeting times" value="Lunchtime"> Lunchtime</label>
             <label class="opt"><input type="checkbox" name="Meeting times" value="After closing (5:30 to 7 pm)"> After closing (5:30 to 7 pm)</label>
             <label class="opt"><input type="checkbox" name="Meeting times" value="Online only"> Online only</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>7. Would these meeting habits make you more likely to attend?</legend>
+            <p style="margin:2px 0 4px;font-weight:700;color:var(--ink)">a. Meetings that start on time and end in one hour, strictly.</p>
+            <label class="opt"><input type="radio" name="One-hour meetings" value="Yes"> Yes</label>
+            <label class="opt"><input type="radio" name="One-hour meetings" value="No difference"> No difference</label>
+            <label class="opt"><input type="radio" name="One-hour meetings" value="No"> No</label>
+            <p style="margin:14px 0 4px;font-weight:700;color:var(--ink)">b. The agenda emailed to members 5 days before each meeting.</p>
+            <label class="opt"><input type="radio" name="Agenda 5 days ahead" value="Yes"> Yes</label>
+            <label class="opt"><input type="radio" name="Agenda 5 days ahead" value="No difference"> No difference</label>
+            <label class="opt"><input type="radio" name="Agenda 5 days ahead" value="No"> No</label>
           </fieldset>
 
           <fieldset>
@@ -177,7 +184,7 @@
           </fieldset>
 
           <fieldset>
-            <label class="q" for="contact">12. If you'd like us to follow up, leave your name and email or phone. <span class="hint">(optional)</span></label>
+            <label class="q" for="contact">12. If you'd like us to follow up, leave your name and email or phone. <span class="hint">(optional; leave blank to stay anonymous)</span></label>
             <input type="text" id="contact" name="Follow-up contact">
           </fieldset>
 
@@ -208,7 +215,7 @@
           if (e.target.type !== 'checkbox') return;
           if (fs.querySelectorAll('input:checked').length > max) {
             e.target.checked = false;
-            status.textContent = 'Please pick up to ' + max + ' for question 5.';
+            status.textContent = 'Please pick up to ' + max + ' for question 4.';
           } else { status.textContent = ''; }
         });
       });
