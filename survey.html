@@ -56,7 +56,7 @@
   <div class="page-title bold">
     <div class="wrap">
       <h1>Help Shape the Papillion Business Association</h1>
-      <p>A 3-minute survey for Papillion businesses and nonprofits, members or not. Open through Wednesday, January 13, 2027.</p>
+      <p>A 5-minute survey for Papillion businesses and nonprofits, members or not. Open through Wednesday, January 13, 2027.</p>
     </div>
   </div>
 
@@ -72,7 +72,7 @@
           <input type="hidden" name="from_name" value="PBA Member Survey">
           <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off">
 
-          <p>We're building what the Papillion Business Association can be in 2027, and we want it shaped by the people who run Papillion's businesses and nonprofits. This survey is anonymous: we don't ask for your name or business, and only the first question is required. If you'd like us to follow up, you can leave your contact information at the end. Thank you for your time and your ideas.</p>
+          <p>We're building what the Papillion Business Association can be in 2027, and we want it shaped by the people who run Papillion's businesses and nonprofits. This survey is anonymous: we don't ask for your name or business. Only the questions marked * are required. If you'd like us to follow up, you can leave your contact information at the end. Thank you for your time and your ideas.</p>
 
           <h3>About you</h3>
 
@@ -101,10 +101,41 @@
             <label class="opt"><input type="radio" name="Type" value="Other"> Other</label>
           </fieldset>
 
+          <h3>Your marketing</h3>
+
+          <fieldset>
+            <legend>4. Which social media accounts does your business or organization have?</legend>
+            <label class="opt"><input type="checkbox" name="Social media" value="Facebook"> Facebook</label>
+            <label class="opt"><input type="checkbox" name="Social media" value="Instagram"> Instagram</label>
+            <label class="opt"><input type="checkbox" name="Social media" value="TikTok"> TikTok</label>
+            <label class="opt"><input type="checkbox" name="Social media" value="LinkedIn"> LinkedIn</label>
+            <label class="opt"><input type="checkbox" name="Social media" value="YouTube"> YouTube</label>
+            <label class="opt"><input type="checkbox" name="Social media" value="X (Twitter)"> X (Twitter)</label>
+            <label class="opt"><input type="checkbox" name="Social media" value="Nextdoor"> Nextdoor</label>
+            <label class="opt"><input type="checkbox" name="Social media" value="Google Business Profile"> Google Business Profile</label>
+            <label class="opt"><input type="checkbox" name="Social media" value="None yet"> None yet</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>5. Who manages your website?</legend>
+            <label class="opt"><input type="radio" name="Website managed by" value="I do it myself"> I do it myself</label>
+            <label class="opt"><input type="radio" name="Website managed by" value="Someone on my team"> Someone on my team</label>
+            <label class="opt"><input type="radio" name="Website managed by" value="An outside company"> An outside company</label>
+            <label class="opt"><input type="radio" name="Website managed by" value="No website yet"> We don't have a website yet</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>6. Would you like resources to help with your social media or website?</legend>
+            <label class="opt"><input type="radio" name="Marketing resources" value="Social media"> Yes, social media</label>
+            <label class="opt"><input type="radio" name="Marketing resources" value="Website"> Yes, website</label>
+            <label class="opt"><input type="radio" name="Marketing resources" value="Both"> Yes, both</label>
+            <label class="opt"><input type="radio" name="Marketing resources" value="No thanks"> No thanks</label>
+          </fieldset>
+
           <h3>What we can be</h3>
 
-          <fieldset data-max="3">
-            <legend>4. Which of these would be most valuable to you? <span class="hint">Pick up to 3.</span></legend>
+          <fieldset data-min="3">
+            <legend>7. Which of these would be most valuable to you? <span class="req">*</span> <span class="hint">Pick at least 3.</span></legend>
             <label class="opt"><input type="checkbox" name="Most valuable" value="Promotion on Facebook and the website directory"> Promotion on our Facebook page and website directory</label>
             <label class="opt"><input type="checkbox" name="Most valuable" value="Events that bring customers to members"> Events that bring customers to member businesses</label>
             <label class="opt"><input type="checkbox" name="Most valuable" value="Networking with other owners"> Networking with other owners</label>
@@ -115,7 +146,7 @@
           </fieldset>
 
           <fieldset>
-            <legend>5. What kinds of events would you like us to host or support?</legend>
+            <legend>8. What kinds of events would you like us to host or support?</legend>
             <label class="opt"><input type="checkbox" name="Events" value="Networking mornings or mixers"> Networking mornings or after-hours mixers</label>
             <label class="opt"><input type="checkbox" name="Events" value="Seasonal shopping or open-house events"> Seasonal shopping or open-house events</label>
             <label class="opt"><input type="checkbox" name="Events" value="Workshops and speakers"> Workshops and speakers</label>
@@ -126,7 +157,7 @@
           </fieldset>
 
           <fieldset>
-            <legend>6. When can you most easily attend a meeting?</legend>
+            <legend>9. When can you most easily attend a meeting?</legend>
             <label class="opt"><input type="checkbox" name="Meeting times" value="Before opening (7:30 to 9 am)"> Before opening (7:30 to 9 am)</label>
             <label class="opt"><input type="checkbox" name="Meeting times" value="Lunchtime"> Lunchtime</label>
             <label class="opt"><input type="checkbox" name="Meeting times" value="After closing (5:30 to 7 pm)"> After closing (5:30 to 7 pm)</label>
@@ -134,19 +165,19 @@
           </fieldset>
 
           <fieldset>
-            <legend>7. Would these meeting habits make you more likely to attend?</legend>
+            <legend>10. Would these meeting habits make you more likely to attend?</legend>
             <p style="margin:2px 0 4px;font-weight:700;color:var(--ink)">a. Meetings that start on time and end in one hour, strictly.</p>
             <label class="opt"><input type="radio" name="One-hour meetings" value="Yes"> Yes</label>
             <label class="opt"><input type="radio" name="One-hour meetings" value="No difference"> No difference</label>
             <label class="opt"><input type="radio" name="One-hour meetings" value="No"> No</label>
-            <p style="margin:14px 0 4px;font-weight:700;color:var(--ink)">b. The agenda emailed to members 5 days before each meeting.</p>
+            <p style="margin:14px 0 4px;font-weight:700;color:var(--ink)">b. The agenda emailed to members at least 5 days before each meeting.</p>
             <label class="opt"><input type="radio" name="Agenda 5 days ahead" value="Yes"> Yes</label>
             <label class="opt"><input type="radio" name="Agenda 5 days ahead" value="No difference"> No difference</label>
             <label class="opt"><input type="radio" name="Agenda 5 days ahead" value="No"> No</label>
           </fieldset>
 
           <fieldset>
-            <legend>8. How would you like to hear from us?</legend>
+            <legend>11. How would you like to hear from us?</legend>
             <label class="opt"><input type="checkbox" name="Contact by" value="Email"> Email</label>
             <label class="opt"><input type="checkbox" name="Contact by" value="Facebook"> Facebook</label>
             <label class="opt"><input type="checkbox" name="Contact by" value="Text message"> Text message</label>
@@ -156,7 +187,7 @@
           <h3>Getting involved</h3>
 
           <fieldset>
-            <legend>9. How likely are you to be a member in 2027?</legend>
+            <legend>12. How likely are you to be a member in 2027?</legend>
             <div class="scale">
               <label><input type="radio" name="Likely 2027 (1-5)" value="1">1</label>
               <label><input type="radio" name="Likely 2027 (1-5)" value="2">2</label>
@@ -168,7 +199,14 @@
           </fieldset>
 
           <fieldset>
-            <legend>10. Would you like to help with any of these?</legend>
+            <legend>13. Would you like the option to pay dues for 3 years at a time?</legend>
+            <label class="opt"><input type="radio" name="3-year dues option" value="Yes"> Yes</label>
+            <label class="opt"><input type="radio" name="3-year dues option" value="Maybe"> Maybe</label>
+            <label class="opt"><input type="radio" name="3-year dues option" value="No"> No, yearly is better for me</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>14. Would you like to help with any of these?</legend>
             <label class="opt"><input type="checkbox" name="Help with" value="Events committee"> Events committee</label>
             <label class="opt"><input type="checkbox" name="Help with" value="Membership committee"> Membership committee</label>
             <label class="opt"><input type="checkbox" name="Help with" value="Marketing committee"> Marketing committee</label>
@@ -179,12 +217,12 @@
           </fieldset>
 
           <fieldset>
-            <label class="q" for="idea">11. What is one thing the Papillion Business Association should do in 2027?</label>
+            <label class="q" for="idea">15. What is one thing the Papillion Business Association should do in 2027?</label>
             <textarea id="idea" name="One thing for 2027"></textarea>
           </fieldset>
 
           <fieldset>
-            <label class="q" for="contact">12. If you'd like us to follow up, leave your name and email or phone. <span class="hint">(optional; leave blank to stay anonymous)</span></label>
+            <label class="q" for="contact">16. If you'd like us to follow up, leave your name and email or phone. <span class="hint">(optional; leave blank to stay anonymous)</span></label>
             <input type="text" id="contact" name="Follow-up contact">
           </fieldset>
 
@@ -208,20 +246,17 @@
       var form = document.getElementById('survey');
       var status = document.getElementById('survey-status');
 
-      // "Pick up to 3": stop a fourth box from being ticked.
-      form.querySelectorAll('fieldset[data-max]').forEach(function (fs) {
-        var max = +fs.dataset.max;
-        fs.addEventListener('change', function (e) {
-          if (e.target.type !== 'checkbox') return;
-          if (fs.querySelectorAll('input:checked').length > max) {
-            e.target.checked = false;
-            status.textContent = 'Please pick up to ' + max + ' for question 4.';
-          } else { status.textContent = ''; }
-        });
-      });
-
       form.addEventListener('submit', function (e) {
         e.preventDefault();
+        // "Pick at least 3" check.
+        var short = Array.prototype.find.call(form.querySelectorAll('fieldset[data-min]'), function (fs) {
+          return fs.querySelectorAll('input:checked').length < +fs.dataset.min;
+        });
+        if (short) {
+          status.textContent = 'Please pick at least ' + short.dataset.min + ' choices for question ' + short.querySelector('legend').textContent.split('.')[0] + '.';
+          short.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          return;
+        }
         // Join each question's ticked boxes into one line so the emailed response is easy to read.
         var data = {};
         new FormData(form).forEach(function (value, key) {
