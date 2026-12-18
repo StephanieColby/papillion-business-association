@@ -8,7 +8,7 @@
   <link rel="icon" type="image/png" href="images/favicon.png">
   <link rel="apple-touch-icon" href="images/favicon.png">
   <meta property="og:image" content="https://stephaniecolby.github.io/papillion-business-association/images/og-image.png">
-  <link rel="stylesheet" href="style.css?v=17">
+  <link rel="stylesheet" href="style.css?v=18">
 </head>
 <body>
 
@@ -41,7 +41,7 @@
     <div class="wrap">
       <div class="center">
         <p class="lead"><span class="on-hover">Hover over a logo to meet the business.</span><span class="on-touch">Tap a logo to meet the business.</span></p>
-        <input class="search" id="search" type="search" placeholder="Search by name or category..." aria-label="Search the directory">
+        <div class="search-row"><input class="search" id="search" type="search" placeholder="Search by name, category, or &quot;open now&quot;..." aria-label="Search the directory"><button type="button" class="open-now-btn" id="open-now" aria-pressed="false">Open now</button></div>
       </div>
 
       <div class="lineup" id="directory">
@@ -61,8 +61,9 @@
              ========================================================= -->
 
         <div class="biz" tabindex="0">
-          <div class="biz-logo"><img src="images/logo-american-legion-post-32-ne.webp" alt="American Legion Post 32 logo"></div>
-          <div class="biz-name">American Legion Post 32</div>
+          <div class="biz-logo"><img src="images/logo-american-legion-post-32-ne.webp" alt="American Legion Post 32 logo">
+            <div class="biz-name">American Legion Post 32</div>
+          </div>
           <div class="biz-pop">
             <div class="biz-about">
               <span class="tag">Community Organization</span>
@@ -79,8 +80,9 @@
         </div>
 
         <div class="biz" tabindex="0" data-hours="mon 8:00-17:30, tue 8:00-17:30, wed 8:00-17:30, thu 8:00-17:30, fri 8:00-17:00">
-          <div class="biz-logo"><img src="images/logo-dons-auto-repair.webp" alt="Don's Auto Repair logo"></div>
-          <div class="biz-name">Don's Auto Repair</div>
+          <div class="biz-logo"><img src="images/logo-dons-auto-repair.webp" alt="Don's Auto Repair logo">
+            <div class="biz-name">Don's Auto Repair</div>
+          </div>
           <div class="biz-pop">
             <div class="biz-about">
               <span class="tag">Automotive</span>
@@ -96,8 +98,9 @@
         </div>
 
         <div class="biz" tabindex="0">
-          <div class="biz-logo"><img src="images/logo-wood-and-knit-be-nice.webp" alt="Wood &amp; Knit Be Nice Music Studio logo"></div>
-          <div class="biz-name">Wood &amp; Knit Be Nice Music Studio</div>
+          <div class="biz-logo"><img src="images/logo-wood-and-knit-be-nice.webp" alt="Wood &amp; Knit Be Nice Music Studio logo">
+            <div class="biz-name">Wood &amp; Knit Be Nice Music Studio</div>
+          </div>
           <div class="biz-pop">
             <div class="biz-about">
               <span class="tag">Music &amp; Crafts</span>
@@ -111,8 +114,9 @@
         </div>
 
         <div class="biz" tabindex="0" data-hours="mon 10:00-14:00, tue 7:00-10:00, wed 10:00-14:00, thu 7:00-10:00">
-          <div class="biz-logo"><img src="images/logo-moving-veterans-forward.webp" alt="Moving Veterans Forward logo"></div>
-          <div class="biz-name">Moving Veterans Forward</div>
+          <div class="biz-logo"><img src="images/logo-moving-veterans-forward.webp" alt="Moving Veterans Forward logo">
+            <div class="biz-name">Moving Veterans Forward</div>
+          </div>
           <div class="biz-pop">
             <div class="biz-about">
               <span class="tag">Nonprofit</span>
@@ -128,8 +132,9 @@
         </div>
 
         <div class="biz" tabindex="0" data-hours="24/7">
-          <div class="biz-logo"><img src="images/logo-sustainable-heating-air.webp" alt="Sustainable Heating and Air logo"></div>
-          <div class="biz-name">Sustainable Heating and Air</div>
+          <div class="biz-logo"><img src="images/logo-sustainable-heating-air.webp" alt="Sustainable Heating and Air logo">
+            <div class="biz-name">Sustainable Heating and Air</div>
+          </div>
           <div class="biz-pop">
             <div class="biz-about">
               <span class="tag">Home Services</span>
@@ -147,7 +152,7 @@
 
       </div>
 
-      <p id="no-results" class="center" style="display:none">No businesses match your search.</p>
+      <p id="no-results" class="center" style="display:none">No businesses match. Try clearing the search or the Open now filter.</p>
 
       <div class="card center" style="margin-top:60px">
         <h3>Own a business in Papillion?</h3>
@@ -200,7 +205,7 @@
           el.textContent = st.text; el.classList.toggle('is-open', st.open);
         });
       }
-      update(); setInterval(update, 60000);
+      update(); setInterval(function () { update(); if (window.filterDirectory) window.filterDirectory(); }, 60000);
     })();
     // Keep the wide pop-out on screen: anchor it left or right near the page edges.
     function place(t) {
@@ -213,14 +218,21 @@
     tiles.forEach(function (t) {
       ['mouseenter', 'focusin', 'click'].forEach(function (ev) { t.addEventListener(ev, function () { place(t); }); });
     });
-    document.getElementById('search').addEventListener('input', function () {
-      var q = this.value.toLowerCase(), shown = 0;
+    var openOnly = false, openBtn = document.getElementById('open-now'), searchBox = document.getElementById('search');
+    function filter() {
+      var q = searchBox.value.toLowerCase().trim(), shown = 0, wantOpen = openOnly;
+      if (q.indexOf('open now') !== -1) { wantOpen = true; q = q.replace('open now', '').trim(); }
       tiles.forEach(function (t) {
-        var match = t.textContent.toLowerCase().indexOf(q) !== -1;
+        var h = t.querySelector('.biz-hours');
+        var match = t.textContent.toLowerCase().indexOf(q) !== -1 && (!wantOpen || (h && h.classList.contains('is-open')));
         t.style.display = match ? '' : 'none';
         if (match) shown++;
       });
       document.getElementById('no-results').style.display = shown ? 'none' : 'block';
+    }
+    searchBox.addEventListener('input', filter); window.filterDirectory = filter;
+    openBtn.addEventListener('click', function () {
+      openOnly = !openOnly; openBtn.setAttribute('aria-pressed', openOnly); openBtn.classList.toggle('on', openOnly); filter();
     });
     tiles.forEach(function (t) {
       t.querySelector('.biz-logo').addEventListener('click', function (e) {
