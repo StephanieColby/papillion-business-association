@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2027 Member Survey | Papillion Business Association</title>
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Papillion, Nebraska businesses and nonprofits working together to make Papillion the place everyone wants to be.">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="apple-touch-icon" href="images/favicon.png">
+  <meta property="og:image" content="https://stephaniecolby.github.io/papillion-business-association/images/og-image.png">
+  <link rel="stylesheet" href="style.css?v=19">
+  <style>
+    .survey fieldset { border: 0; margin: 0 0 26px; padding: 0; }
+    .survey legend, .survey label.q { display: block; font-weight: 800; color: var(--night); margin-bottom: 8px; font-size: 1.05rem; }
+    .survey .hint { font-weight: 600; color: var(--muted); font-size: 0.92rem; }
+    .survey .opt { display: flex; gap: 10px; align-items: flex-start; padding: 6px 0; font-weight: 600; cursor: pointer; }
+    .survey .opt input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--monarch); flex: none; }
+    .survey input[type=text], .survey input[type=email], .survey textarea {
+      width: 100%; font: inherit; padding: 12px 14px; border: 2px solid var(--line); border-radius: 12px; background: #fff; }
+    .survey input:focus, .survey textarea:focus { outline: none; border-color: var(--monarch); }
+    .survey textarea { min-height: 110px; resize: vertical; }
+    .survey .scale { display: flex; gap: 8px; flex-wrap: wrap; }
+    .survey .scale label { flex: 1 1 52px; text-align: center; border: 2px solid var(--line); border-radius: 12px; padding: 10px 0; font-weight: 800; cursor: pointer; background: #fff; }
+    .survey .scale input { position: absolute; opacity: 0; }
+    .survey .scale label:has(input:checked) { background: var(--night); color: #fff; border-color: var(--night); }
+    .survey .scale-ends { display: flex; justify-content: space-between; font-size: 0.85rem; color: var(--muted); margin-top: 4px; }
+    .survey h3 { margin: 34px 0 14px; padding-top: 18px; border-top: 2px solid var(--line); }
+    .survey h3:first-of-type { margin-top: 0; padding-top: 0; border-top: 0; }
+    .survey .req { color: var(--rust); }
+    .survey .botcheck { display: none; }
+    #survey-status { margin-top: 14px; font-weight: 700; }
+    #survey-thanks { display: none; text-align: center; }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER (this block is the same on every page) ===== -->
+  <header class="site-header bold">
+    <div class="wrap">
+      <a class="logo" href="index.html">
+        <img src="images/logo-small.webp" alt="Papillion Business Association">
+      </a>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="directory.html">Member Directory</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="board.html">Our Board</a></li>
+          <li><a href="join.html" class="nav-cta">Join Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-title bold">
+    <div class="wrap">
+      <h1>Help Shape the Papillion Business Association</h1>
+      <p>A 3-minute survey for Papillion businesses and nonprofits, members or not. Open through Wednesday, January 13, 2027.</p>
+    </div>
+  </div>
+
+  <!-- ===== MEMBER SURVEY (not linked in the menu; share the link directly) =====
+       Answers are sent through Web3Forms and emailed to papilliondba@gmail.com.
+       To turn the survey off after it closes, delete this page or replace the form with a short "closed" note. -->
+  <section>
+    <div class="wrap" style="max-width:760px">
+      <div class="card">
+        <form id="survey" class="survey" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="WEB3FORMS_ACCESS_KEY">
+          <input type="hidden" name="subject" value="New member survey response">
+          <input type="hidden" name="from_name" value="PBA Member Survey">
+          <input type="checkbox" name="botcheck" class="botcheck" tabindex="-1" autocomplete="off">
+
+          <p>We're building what the Papillion Business Association can be in 2027, and we want it shaped by the people who run Papillion's businesses and nonprofits. This survey is anonymous: we don't ask for your name or business, and only the first question is required. If you'd like us to follow up, you can leave your contact information at the end. Thank you for your time and your ideas.</p>
+
+          <h3>About you</h3>
+
+          <fieldset>
+            <legend>1. Which best describes you? <span class="req">*</span></legend>
+            <label class="opt"><input type="radio" name="Member status" value="Current member" required> Current member</label>
+            <label class="opt"><input type="radio" name="Member status" value="Past member"> Past member</label>
+            <label class="opt"><input type="radio" name="Member status" value="Not a member yet"> Not a member yet</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>2. Where is your business located?</legend>
+            <label class="opt"><input type="radio" name="Location" value="Historic downtown Papillion"> Historic downtown Papillion</label>
+            <label class="opt"><input type="radio" name="Location" value="Elsewhere in Papillion"> Elsewhere in Papillion</label>
+            <label class="opt"><input type="radio" name="Location" value="Outside Papillion"> Outside Papillion</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>3. What kind of business or organization?</legend>
+            <label class="opt"><input type="radio" name="Type" value="Retail"> Retail</label>
+            <label class="opt"><input type="radio" name="Type" value="Restaurant, bar or cafe"> Restaurant, bar or cafe</label>
+            <label class="opt"><input type="radio" name="Type" value="Professional services"> Professional services</label>
+            <label class="opt"><input type="radio" name="Type" value="Trades and home services"> Trades and home services</label>
+            <label class="opt"><input type="radio" name="Type" value="Health, beauty or fitness"> Health, beauty or fitness</label>
+            <label class="opt"><input type="radio" name="Type" value="Nonprofit or civic organization"> Nonprofit or civic organization</label>
+            <label class="opt"><input type="radio" name="Type" value="Other"> Other</label>
+          </fieldset>
+
+          <h3>What we can be</h3>
+
+          <fieldset data-max="3">
+            <legend>4. Which of these would be most valuable to you? <span class="hint">Pick up to 3.</span></legend>
+            <label class="opt"><input type="checkbox" name="Most valuable" value="Promotion on Facebook and the website directory"> Promotion on our Facebook page and website directory</label>
+            <label class="opt"><input type="checkbox" name="Most valuable" value="Events that bring customers to members"> Events that bring customers to member businesses</label>
+            <label class="opt"><input type="checkbox" name="Most valuable" value="Networking with other owners"> Networking with other owners</label>
+            <label class="opt"><input type="checkbox" name="Most valuable" value="A shared voice with the City"> A shared voice with the City (parking, signage, permits)</label>
+            <label class="opt"><input type="checkbox" name="Most valuable" value="Workshops"> Workshops (marketing, social media, hiring, finances)</label>
+            <label class="opt"><input type="checkbox" name="Most valuable" value="Member-to-member referrals"> Members referring customers to each other</label>
+            <label class="opt"><input type="checkbox" name="Most valuable" value="Group discounts or shared resources"> Group discounts or shared resources</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>5. What kinds of events would you like us to host or support?</legend>
+            <label class="opt"><input type="checkbox" name="Events" value="Networking mornings or mixers"> Networking mornings or after-hours mixers</label>
+            <label class="opt"><input type="checkbox" name="Events" value="Seasonal shopping or open-house events"> Seasonal shopping or open-house events</label>
+            <label class="opt"><input type="checkbox" name="Events" value="Workshops and speakers"> Workshops and speakers</label>
+            <label class="opt"><input type="checkbox" name="Events" value="State of the City"> State of the City</label>
+            <label class="opt"><input type="checkbox" name="Events" value="Grand openings and ribbon cuttings"> Grand openings and ribbon cuttings</label>
+            <label class="opt"><input type="checkbox" name="Events" value="Community festivals"> Community festivals</label>
+            <label class="opt"><input type="checkbox" name="Events" value="Other"> Other</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>6. When can you most easily attend a meeting?</legend>
+            <label class="opt"><input type="checkbox" name="Meeting times" value="Before opening (7:30 to 9 am)"> Before opening (7:30 to 9 am)</label>
+            <label class="opt"><input type="checkbox" name="Meeting times" value="Lunchtime"> Lunchtime</label>
+            <label class="opt"><input type="checkbox" name="Meeting times" value="After closing (5:30 to 7 pm)"> After closing (5:30 to 7 pm)</label>
+            <label class="opt"><input type="checkbox" name="Meeting times" value="Online only"> Online only</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>7. Would these meeting habits make you more likely to attend?</legend>
+            <p style="margin:2px 0 4px;font-weight:700;color:var(--ink)">a. Meetings that start on time and end in one hour, strictly.</p>
+            <label class="opt"><input type="radio" name="One-hour meetings" value="Yes"> Yes</label>
+            <label class="opt"><input type="radio" name="One-hour meetings" value="No difference"> No difference</label>
+            <label class="opt"><input type="radio" name="One-hour meetings" value="No"> No</label>
+            <p style="margin:14px 0 4px;font-weight:700;color:var(--ink)">b. The agenda emailed to members 5 days before each meeting.</p>
+            <label class="opt"><input type="radio" name="Agenda 5 days ahead" value="Yes"> Yes</label>
+            <label class="opt"><input type="radio" name="Agenda 5 days ahead" value="No difference"> No difference</label>
+            <label class="opt"><input type="radio" name="Agenda 5 days ahead" value="No"> No</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>8. How would you like to hear from us?</legend>
+            <label class="opt"><input type="checkbox" name="Contact by" value="Email"> Email</label>
+            <label class="opt"><input type="checkbox" name="Contact by" value="Facebook"> Facebook</label>
+            <label class="opt"><input type="checkbox" name="Contact by" value="Text message"> Text message</label>
+            <label class="opt"><input type="checkbox" name="Contact by" value="In-person visits"> In-person visits</label>
+          </fieldset>
+
+          <h3>Getting involved</h3>
+
+          <fieldset>
+            <legend>9. How likely are you to be a member in 2027?</legend>
+            <div class="scale">
+              <label><input type="radio" name="Likely 2027 (1-5)" value="1">1</label>
+              <label><input type="radio" name="Likely 2027 (1-5)" value="2">2</label>
+              <label><input type="radio" name="Likely 2027 (1-5)" value="3">3</label>
+              <label><input type="radio" name="Likely 2027 (1-5)" value="4">4</label>
+              <label><input type="radio" name="Likely 2027 (1-5)" value="5">5</label>
+            </div>
+            <div class="scale-ends"><span>Not likely</span><span>Definitely</span></div>
+          </fieldset>
+
+          <fieldset>
+            <legend>10. Would you like to help with any of these?</legend>
+            <label class="opt"><input type="checkbox" name="Help with" value="Events committee"> Events committee</label>
+            <label class="opt"><input type="checkbox" name="Help with" value="Membership committee"> Membership committee</label>
+            <label class="opt"><input type="checkbox" name="Help with" value="Marketing committee"> Marketing committee</label>
+            <label class="opt"><input type="checkbox" name="Help with" value="Hosting a meeting"> Hosting a meeting at my business</label>
+            <label class="opt"><input type="checkbox" name="Help with" value="Member Spotlight"> Being featured in a Member Spotlight</label>
+            <label class="opt"><input type="checkbox" name="Help with" value="Sponsoring an event"> Sponsoring an event</label>
+            <label class="opt"><input type="checkbox" name="Help with" value="Not right now"> Not right now</label>
+          </fieldset>
+
+          <fieldset>
+            <label class="q" for="idea">11. What is one thing the Papillion Business Association should do in 2027?</label>
+            <textarea id="idea" name="One thing for 2027"></textarea>
+          </fieldset>
+
+          <fieldset>
+            <label class="q" for="contact">12. If you'd like us to follow up, leave your name and email or phone. <span class="hint">(optional; leave blank to stay anonymous)</span></label>
+            <input type="text" id="contact" name="Follow-up contact">
+          </fieldset>
+
+          <div class="center">
+            <button type="submit" class="btn">Send my answers</button>
+            <p id="survey-status" role="status"></p>
+          </div>
+        </form>
+
+        <div id="survey-thanks" role="status">
+          <h2>Thank you</h2>
+          <p>Your answers are in. We'll share what we heard at our membership meeting on Monday, January 18, 2027, at 6:30 PM at American Legion Post 32. <a href="agenda.html">See the agenda</a>.</p>
+          <p><a class="btn" href="join.html">Learn about membership</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    (function () {
+      var form = document.getElementById('survey');
+      var status = document.getElementById('survey-status');
+
+      // "Pick up to 3": stop a fourth box from being ticked.
+      form.querySelectorAll('fieldset[data-max]').forEach(function (fs) {
+        var max = +fs.dataset.max;
+        fs.addEventListener('change', function (e) {
+          if (e.target.type !== 'checkbox') return;
+          if (fs.querySelectorAll('input:checked').length > max) {
+            e.target.checked = false;
+            status.textContent = 'Please pick up to ' + max + ' for question 4.';
+          } else { status.textContent = ''; }
+        });
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        // Join each question's ticked boxes into one line so the emailed response is easy to read.
+        var data = {};
+        new FormData(form).forEach(function (value, key) {
+          data[key] = data[key] ? data[key] + ', ' + value : value;
+        });
+        var button = form.querySelector('button');
+        button.disabled = true;
+        status.textContent = 'Sending...';
+        fetch(form.action, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+          body: JSON.stringify(data)
+        }).then(function (r) { return r.json(); }).then(function (res) {
+          if (!res.success) throw new Error(res.message);
+          form.style.display = 'none';
+          document.getElementById('survey-thanks').style.display = 'block';
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }).catch(function () {
+          button.disabled = false;
+          status.innerHTML = 'Something went wrong. Please try again, or email your answers to <a href="mailto:papilliondba@gmail.com">papilliondba@gmail.com</a>.';
+        });
+      });
+    })();
+  </script>
+
+  <!-- ===== FOOTER (this block is the same on every page) ===== -->
+  <footer>
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <img class="footer-logo" src="images/logo-small.webp" alt="Papillion Business Association">
+          <p>Businesses and nonprofits working together to make Papillion, Nebraska, the place everyone wants to be.</p>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <p>Email: <a href="mailto:papilliondba@gmail.com">papilliondba@gmail.com</a><br>
+          <a href="tel:+15313295635">(531) 329-5635</a> (call or text)</p>
+        </div>
+        <div>
+          <h3>Follow along</h3>
+          <p><a href="https://www.facebook.com/PapillionDowntownBusinessAssociation">Facebook</a><br>
+          <a href="agenda.html">General membership meeting agenda</a><br>
+          <a href="mailto:papilliondba@gmail.com?subject=Request%20for%20meeting%20minutes&amp;body=Which%20meeting%20date(s)%20would%20you%20like%20minutes%20for%3F">Request meeting minutes</a></p>
+        </div>
+        <div>
+          <h3>Accountability</h3>
+          <p>Transparency, bylaws, financials and Form 990<br>
+          <em>Coming soon</em></p>
+        </div>
+      </div>
+      <p class="fine">&copy; 2026 Papillion Business Association</p>
+    </div>
+  </footer>
+
+</body>
+</html>
