@@ -597,10 +597,14 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .agenda strong { display: block; font-size: 1.1rem; color: var(--night); }
 .agenda span { display: block; color: var(--muted); }
 
-/* Footer bottom row with site credit banner */
+/* Donate button for nonprofit members (directory pop-out) */
+.biz-pop a.donate-btn { display: inline-block; margin-top: 8px; padding: 8px 20px; border-radius: 999px; background: var(--monarch); color: #fff; font-weight: 800; text-decoration: none; box-shadow: 3px 3px 0 var(--sun); }
+.biz-pop a.donate-btn:hover, .biz-pop a.donate-btn:focus-visible { background: var(--sun); color: var(--night); box-shadow: 3px 3px 0 var(--monarch); }
+
+/* Footer bottom row */
 .footer-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
 .footer-bottom p { margin: 0; }
-.site-credit { display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px 6px 6px; border-radius: 999px; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); font-size: 0.85rem; }
-.site-credit strong { color: #fff; }
-.credit-mark { display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--monarch); color: #fff; font-family: var(--display); font-weight: 800; font-size: 0.62rem; letter-spacing: 0.04em; }
-.site-credit img { height: 34px; width: auto; border-radius: 6px; }
+
+/* Cream design-credit banner along the very bottom */
+.credit-banner { background: #F7F2E8; display: flex; justify-content: center; align-items: center; padding: 10px 16px; }
+.credit-banner img { display: block; width: 230px; height: auto; }

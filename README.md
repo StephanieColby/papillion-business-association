@@ -109,4 +109,4 @@ At the top of `style.css` are the colors, taken from the City of Papillion logo 
 2. Upload all of these files (drag them onto the repo's "Add file > Upload files" page).
 3. Go to **Settings > Pages**. Under "Build and deployment", set Source to **Deploy from a branch**, branch **main**, folder **/ (root)**, and click Save.
 4. After a minute or two the site is live at `https://YOUR-USERNAME.github.io/pdba-website/`.
-5. Later, you can connect a custom domain (such as `papillionbusiness.org`) in the same Settings > Pages screen.
+5. Later, you can connect a custom domain (papilliondba.com) in the same Settings > Pages screen.
