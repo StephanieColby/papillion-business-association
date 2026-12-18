@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://stephaniecolby.github.io/papillion-business-association/sitemap.xml
