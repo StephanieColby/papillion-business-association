@@ -541,6 +541,23 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .biz-hours.is-open { color: #2E7D32; }
 .biz-hours.is-open::before { background: #2E7D32; }
 
+/* Feature cards: one even navy outline, one colored shadow each, no tilt */
+.card.feature, .card.feature:nth-child(n) { border: 3px solid var(--night); }
+.tilt:nth-child(odd), .tilt:nth-child(even) { transform: none; }
+
+/* Join page (from the official Join Us sheet) */
+.join-stats { margin-top: 0; clip-path: none; padding: 70px 0; }
+.split-2 { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.big-num { font-family: var(--display); font-size: 1.6rem; color: var(--monarch); margin-right: 4px; }
+.research-num { font-family: var(--display); font-weight: 800; font-size: 2.6rem; line-height: 1; color: var(--monarch); margin: 0 0 8px; }
+.research-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.join-steps { list-style: none; padding: 0; max-width: 760px; margin: 24px auto 0; display: grid; gap: 14px; }
+.join-steps li { display: flex; gap: 16px; align-items: center; background: #fff; border: 3px solid var(--night); border-radius: var(--radius); padding: 14px 20px; }
+.join-steps span { flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: var(--monarch); color: #fff; font-family: var(--display); font-weight: 800; font-size: 1.3rem; }
+.join-steps p { margin: 0; }
+.sources { max-width: 860px; margin-left: auto; margin-right: auto; }
+.research-grid .fine-print { font-size: 0.82rem; color: var(--muted); margin-top: 10px; }
+
 /* Directory: name and hours inside the logo card */
 .biz-logo { aspect-ratio: 4 / 5; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; padding: 14px 12px 14px; }
 .biz-logo img { width: 86%; height: auto; flex: 1 1 auto; min-height: 0; max-height: 68%; object-fit: contain; }
