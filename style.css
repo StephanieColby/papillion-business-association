@@ -589,3 +589,10 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .biz-logo img { width: 94%; height: 105px; max-height: none; flex: 0 0 auto; margin: auto 0; }
 @media (max-width: 640px) { .lineup { grid-template-columns: repeat(2, 1fr); } .biz-logo { min-height: 180px; } .biz-logo img { height: 80px; } }
 .biz { display: flex; flex-direction: column; } .biz-logo { flex: 1; }
+
+/* Meeting agenda page */
+.agenda { margin: 10px 0 0; padding-left: 1.4em; }
+.agenda li { margin-bottom: 16px; padding-left: 6px; }
+.agenda li::marker { font-family: var(--display); font-weight: 800; color: var(--monarch); }
+.agenda strong { display: block; font-size: 1.1rem; color: var(--night); }
+.agenda span { display: block; color: var(--muted); }
