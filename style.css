@@ -541,6 +541,10 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .biz-hours.is-open { color: #2E7D32; }
 .biz-hours.is-open::before { background: #2E7D32; }
 
+/* Feature cards: one even navy outline, one colored shadow each, no tilt */
+.card.feature, .card.feature:nth-child(n) { border: 3px solid var(--night); }
+.tilt:nth-child(odd), .tilt:nth-child(even) { transform: none; }
+
 /* Join page (from the official Join Us sheet) */
 .join-stats { margin-top: 0; clip-path: none; padding: 70px 0; }
 .split-2 { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
