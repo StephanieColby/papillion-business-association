@@ -540,3 +540,7 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .biz-hours::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #B8461F; margin-right: 6px; vertical-align: middle; }
 .biz-hours.is-open { color: #2E7D32; }
 .biz-hours.is-open::before { background: #2E7D32; }
+
+/* Feature cards: one even navy outline, one colored shadow each, no tilt */
+.card.feature, .card.feature:nth-child(n) { border: 3px solid var(--night); }
+.tilt:nth-child(odd), .tilt:nth-child(even) { transform: none; }
