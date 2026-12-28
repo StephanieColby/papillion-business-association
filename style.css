@@ -607,3 +607,39 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 /* Footer bottom row */
 .footer-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
 .footer-bottom p { margin: 0; }
+
+/* ---------- Mobile header: menu button beside the logo ---------- */
+.menu-toggle { display: none; }
+@media (max-width: 640px) {
+  .site-header.bold .wrap { flex-wrap: wrap; align-items: center; justify-content: space-between; padding-top: 10px; padding-bottom: 10px; gap: 0; }
+  .site-header.bold .logo { padding: 0; }
+  .logo img, .site-header.bold .logo img { height: 52px; padding: 4px 9px; box-shadow: 3px 3px 0 var(--sun); }
+  .menu-toggle {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: var(--monarch); color: #fff; border: 0; border-radius: 999px;
+    padding: 10px 18px; font: inherit; font-weight: 800; font-size: 0.85rem;
+    text-transform: uppercase; letter-spacing: 0.1em; cursor: pointer;
+  }
+  .menu-toggle .bars, .menu-toggle .bars::before, .menu-toggle .bars::after {
+    display: block; width: 18px; height: 2px; background: #fff; border-radius: 2px; position: relative;
+  }
+  .menu-toggle .bars::before, .menu-toggle .bars::after { content: ""; position: absolute; left: 0; }
+  .menu-toggle .bars::before { top: -6px; }
+  .menu-toggle .bars::after { top: 6px; }
+  .site-header.bold nav { display: none; width: 100%; }
+  .site-header.bold.nav-open nav { display: block; }
+  .site-header.bold nav ul { flex-direction: column; align-items: stretch; gap: 0; padding: 10px 0 4px; }
+  .site-header.bold nav li { width: 100%; }
+  .site-header.bold nav a { padding: 14px 4px 14px 20px; font-size: 0.9rem; border-top: 1px solid rgba(255,255,255,0.12); }
+  .site-header.bold nav a::before { left: 0; right: auto; top: 12px; bottom: 12px; width: 6px; height: auto; border-radius: 0 4px 4px 0; }
+  .site-header.bold nav a:hover::before, .site-header.bold nav a.active::before { height: auto; width: 10px; }
+  .site-header.bold nav a.nav-cta { border-radius: 999px; text-align: center; margin-top: 12px; padding: 14px; border-top: 0; }
+}
+
+/* ---------- Event date boxes: all one size ---------- */
+.event .date-box {
+  flex: 0 0 96px; width: 96px; height: 96px; box-sizing: border-box; padding: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.event .date-box .month { font-size: 0.72rem; letter-spacing: 0.08em; }
+.event .date-box .day { font-size: 1.9rem; }
