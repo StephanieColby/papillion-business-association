@@ -14,7 +14,7 @@
   <meta property="og:description" content="Membership for Papillion, Nebraska businesses and nonprofits: General $75, Non-Profit $50, Affiliate $100 a year. Pay online or in person.">
   <meta property="og:url" content="https://papilliondba.com/join.html">
   <meta property="og:image" content="https://papilliondba.com/images/og-image.png">
-  <link rel="stylesheet" href="style.css?v=24">
+  <link rel="stylesheet" href="style.css?v=25">
 </head>
 <body>
 
@@ -24,7 +24,8 @@
       <a class="logo" href="index.html">
         <img src="images/logo-small.webp" alt="Papillion Business Association">
       </a>
-      <nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" onclick="var h=this.closest('.site-header');h.classList.toggle('nav-open');this.setAttribute('aria-expanded',h.classList.contains('nav-open'))"><span class="bars" aria-hidden="true"></span>Menu</button>
+      <nav id="site-nav">
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="directory.html">Member Directory</a></li>

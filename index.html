@@ -14,7 +14,7 @@
   <meta property="og:description" content="Find local businesses, nonprofits and veterans organizations in Papillion, Nebraska: auto repair, heating and air, music lessons, veteran support, event hall rentals and ways to donate. See members, events and how to join.">
   <meta property="og:url" content="https://papilliondba.com/">
   <meta property="og:image" content="https://papilliondba.com/images/og-image.png">
-  <link rel="stylesheet" href="style.css?v=24">
+  <link rel="stylesheet" href="style.css?v=25">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -44,7 +44,8 @@
       <a class="logo" href="index.html">
         <img src="images/logo-small.webp" alt="Papillion Business Association">
       </a>
-      <nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" onclick="var h=this.closest('.site-header');h.classList.toggle('nav-open');this.setAttribute('aria-expanded',h.classList.contains('nav-open'))"><span class="bars" aria-hidden="true"></span>Menu</button>
+      <nav id="site-nav">
         <ul>
           <li><a href="index.html" class="active">Home</a></li>
           <li><a href="directory.html">Member Directory</a></li>
