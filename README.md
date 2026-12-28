@@ -115,4 +115,4 @@ At the top of `style.css` are the colors, taken from the City of Papillion logo 
 
 - Every page has its own title and description in its `<head>`. Directory, Home and Events also carry structured data (the `application/ld+json` blocks) that tells Google each member's category, address, phone and hours. When you change a member's details in the directory, change them in that block too.
 - `sitemap.xml` lists the public pages. `robots.txt` points search engines to it.
-- **When the site moves to papilliondba.com**, find and replace `https://stephaniecolby.github.io/papillion-business-association/` with `https://papilliondba.com/` in every `.html` file, `sitemap.xml` and `robots.txt`, then submit `https://papilliondba.com/sitemap.xml` in Google Search Console.
+- **The site lives at papilliondba.com** (since Dec 28, 2026). All canonical, Open Graph, sitemap, robots and JSON-LD links use `https://papilliondba.com/`. Keep the `CNAME` file. Submit `https://papilliondba.com/sitemap.xml` in Google Search Console.
