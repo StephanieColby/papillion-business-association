@@ -303,7 +303,7 @@ footer .fine { border-top: 1px solid rgba(255,255,255,0.12); margin-top: 30px; p
 .president .flip-back .role { color: #FFE7A3; }
 .flip-back p { font-size: 0.98rem; }
 .flip-back .btn { margin-top: 10px; padding: 10px 20px; font-size: 0.95rem; }
-.flip-card.long-bio .flip-back { padding: 22px 20px; }
+.flip-card.long-bio .flip-back { padding: 22px 20px; justify-content: flex-start; overflow-y: auto; }
 .flip-card.long-bio .flip-back p { font-size: 0.86rem; line-height: 1.45; margin: 6px 0; }
 .flip-card.long-bio .flip-back .btn { margin-top: 6px; }
 @media (prefers-reduced-motion: reduce) { .flip-inner { transition: none; } }
