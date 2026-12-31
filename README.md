@@ -111,6 +111,13 @@ At the top of `style.css` are the colors, taken from the City of Papillion logo 
 4. After a minute or two the site is live at `https://YOUR-USERNAME.github.io/pdba-website/`.
 5. Later, you can connect a custom domain (papilliondba.com) in the same Settings > Pages screen.
 
+## Member badges
+`images/badges/` holds the 2027 badges members show on their own websites, in three
+shapes (wide, square, slim) for each length of membership. Members' sites load the
+images from here, so don't rename or delete these files while members are using them.
+If the logo or name changes, replace each image and keep its file name, and every
+member's website updates by itself. For a new year, add new files that start with that year.
+
 ## Search (SEO)
 
 - Every page has its own title and description in its `<head>`. Directory, Home and Events also carry structured data (the `application/ld+json` blocks) that tells Google each member's category, address, phone and hours. When you change a member's details in the directory, change them in that block too.
